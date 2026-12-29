@@ -1,0 +1,9 @@
+/src/
+/mp3/
+/bank/PCM/
+/tree
+/render
+/tests
+*.exe
+*.f32
+__pycache__/

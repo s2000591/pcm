@@ -1,0 +1,106 @@
+{
+  "rate": 22050,
+  "usedBytes": 111537,
+  "format": "PCM signed 12-bit mono, two samples per 3 bytes, least significant bits first",
+  "waves": {
+    "flute": {
+      "offset": 0,
+      "samples": 10804,
+      "root": 72,
+      "tune": 3,
+      "hz": 522.3538306451613,
+      "loopStart": 6836,
+      "loopEndExclusive": 10804
+    },
+    "horn": {
+      "offset": 16206,
+      "samples": 12348,
+      "root": 60,
+      "tune": 3,
+      "hz": 261.1434108527132,
+      "loopStart": 7704,
+      "loopEndExclusive": 12348
+    },
+    "vln": {
+      "offset": 34728,
+      "samples": 15214,
+      "root": 60,
+      "tune": -24,
+      "hz": 265.31302876480544,
+      "loopStart": 9895,
+      "loopEndExclusive": 15214
+    },
+    "bell": {
+      "offset": 57549,
+      "samples": 7056,
+      "root": 84,
+      "tune": -12,
+      "hz": 1053.7,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "harp": {
+      "offset": 68133,
+      "samples": 12568,
+      "root": 48,
+      "tune": 3,
+      "hz": 130.6,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "mar": {
+      "offset": 86985,
+      "samples": 7496,
+      "root": 72,
+      "tune": -4,
+      "hz": 524.6,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "metal": {
+      "offset": 98229,
+      "samples": 2072,
+      "root": 72,
+      "tune": 0,
+      "hz": 523.25,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "silk": {
+      "offset": 101337,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "voice": {
+      "offset": 102237,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "tine": {
+      "offset": 103137,
+      "samples": 5000,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 5000
+    },
+    "reed": {
+      "offset": 110637,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    }
+  }
+}
