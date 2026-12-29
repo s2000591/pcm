@@ -1,0 +1,21 @@
+name: Windows
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -A x64 -DPANEL_TEST=ON
+      - run: cmake --build build --config Release --parallel 3
+      - run: ctest --test-dir build -C Release --output-on-failure
+      - run: ./build/Release/panel.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Muistikuva-0.3.0-Windows-x64
+          path: |
+            build/Muistikuva_artefacts/Release/Standalone/Muistikuva.exe
+            build/Muistikuva_artefacts/Release/VST3/Muistikuva.vst3/
+            Muistikuva.png
+          if-no-files-found: error

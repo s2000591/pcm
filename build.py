@@ -45,7 +45,7 @@ print(len(blob),[(k,round(v['hz'],2),v['tune']) for k,v in D.items()])
 assert len(blob)<=131072
 Path('bank/Muistikuva.rom').write_bytes(blob+bytes(131072-len(blob)))
 json.dump(dict(rate=R,usedBytes=len(blob),format="PCM signed 12-bit mono, two samples per 3 bytes, least significant bits first",waves=D),open('bank/map.json','w'),indent=2)
-with open('engine/Waves.inc','w') as f:
+with open('bank/legacy.inc','w') as f:
  print('enum Index { '+', '.join(D)+' };\ninline constexpr Wave waves[] = {',file=f)
  for k,x in D.items():print('    {%s, %s, %s, %.10f}, // %s'%(x['offset'],x['samples'],x['loopStart'] if x['loopStart']!=None else -1,x['hz'],k),file=f)
  print('};',file=f)

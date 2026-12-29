@@ -1,0 +1,1158 @@
+{
+  "rate": 22050,
+  "usedBytes": 521037,
+  "waves": {
+    "flute": {
+      "offset": 0,
+      "samples": 10804,
+      "root": 72,
+      "tune": 3,
+      "hz": 522.3538306451613,
+      "loopStart": 6836,
+      "loopEndExclusive": 10804
+    },
+    "horn": {
+      "offset": 16206,
+      "samples": 12348,
+      "root": 60,
+      "tune": 3,
+      "hz": 261.1434108527132,
+      "loopStart": 7704,
+      "loopEndExclusive": 12348
+    },
+    "vln": {
+      "offset": 34728,
+      "samples": 15214,
+      "root": 60,
+      "tune": -24,
+      "hz": 265.31302876480544,
+      "loopStart": 9895,
+      "loopEndExclusive": 15214
+    },
+    "bell": {
+      "offset": 57549,
+      "samples": 7056,
+      "root": 84,
+      "tune": -12,
+      "hz": 1053.7,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "harp": {
+      "offset": 68133,
+      "samples": 12568,
+      "root": 48,
+      "tune": 3,
+      "hz": 130.6,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "mar": {
+      "offset": 86985,
+      "samples": 7496,
+      "root": 72,
+      "tune": -4,
+      "hz": 524.6,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "metal": {
+      "offset": 98229,
+      "samples": 2072,
+      "root": 72,
+      "tune": 0,
+      "hz": 523.25,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "silk": {
+      "offset": 101337,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "voice": {
+      "offset": 102237,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "tine": {
+      "offset": 103137,
+      "samples": 5000,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 5000
+    },
+    "reed": {
+      "offset": 110637,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Cello": {
+      "offset": 111537,
+      "samples": 12100,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 7492,
+      "loopEndExclusive": 12100
+    },
+    "Bass": {
+      "offset": 129687,
+      "samples": 12100,
+      "root": 34,
+      "tune": 2,
+      "hz": 58.20501539815222,
+      "loopStart": 7554,
+      "loopEndExclusive": 12100
+    },
+    "Viola": {
+      "offset": 147837,
+      "samples": 12100,
+      "root": 69,
+      "tune": -11,
+      "hz": 442.7137305699482,
+      "loopStart": 7468,
+      "loopEndExclusive": 12100
+    },
+    "Section": {
+      "offset": 165987,
+      "samples": 12100,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.06942937730528,
+      "loopStart": 7491,
+      "loopEndExclusive": 12100
+    },
+    "Trumpet": {
+      "offset": 184137,
+      "samples": 12100,
+      "root": 57,
+      "tune": 1,
+      "hz": 219.92627927146575,
+      "loopStart": 7488,
+      "loopEndExclusive": 12100
+    },
+    "Trombone": {
+      "offset": 202287,
+      "samples": 12100,
+      "root": 57,
+      "tune": 0,
+      "hz": 220.02169197396964,
+      "loopStart": 7490,
+      "loopEndExclusive": 12100
+    },
+    "Clarinet": {
+      "offset": 220437,
+      "samples": 12100,
+      "root": 58,
+      "tune": 0,
+      "hz": 233.10679611650485,
+      "loopStart": 7465,
+      "loopEndExclusive": 12100
+    },
+    "Oboe": {
+      "offset": 238587,
+      "samples": 12100,
+      "root": 58,
+      "tune": -3,
+      "hz": 233.45937770095074,
+      "loopStart": 7472,
+      "loopEndExclusive": 12100
+    },
+    "Bassoon": {
+      "offset": 256737,
+      "samples": 12100,
+      "root": 69,
+      "tune": 0,
+      "hz": 439.94795055302535,
+      "loopStart": 7489,
+      "loopEndExclusive": 12100
+    },
+    "Piano": {
+      "offset": 274887,
+      "samples": 12100,
+      "root": 65,
+      "tune": -1,
+      "hz": 349.468085106383,
+      "loopStart": 7494,
+      "loopEndExclusive": 12100
+    },
+    "Organ": {
+      "offset": 293037,
+      "samples": 12100,
+      "root": 36,
+      "tune": 9,
+      "hz": 65.05795574288724,
+      "loopStart": 7355,
+      "loopEndExclusive": 12100
+    },
+    "Xylo": {
+      "offset": 311187,
+      "samples": 12100,
+      "root": 72,
+      "tune": -12,
+      "hz": 527,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Tuba": {
+      "offset": 329337,
+      "samples": 12100,
+      "root": 34,
+      "tune": -5,
+      "hz": 58.42349304482226,
+      "loopStart": 7571,
+      "loopEndExclusive": 12100
+    },
+    "Piccolo": {
+      "offset": 347487,
+      "samples": 12100,
+      "root": 84,
+      "tune": 5,
+      "hz": 1043.225806451613,
+      "loopStart": 7450,
+      "loopEndExclusive": 12100
+    },
+    "BrakeDrum1": {
+      "offset": 365637,
+      "samples": 5200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.625565,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "BellTree": {
+      "offset": 373437,
+      "samples": 5200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.625565,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Claves1": {
+      "offset": 381237,
+      "samples": 5200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.625565,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Conga": {
+      "offset": 389037,
+      "samples": 5200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.625565,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Triangle": {
+      "offset": 396837,
+      "samples": 5200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.625565,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Gong": {
+      "offset": 404637,
+      "samples": 5200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.625565,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Tambourine": {
+      "offset": 412437,
+      "samples": 5200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.625565,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Vowel1": {
+      "offset": 420237,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Vowel2": {
+      "offset": 421137,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Vowel3": {
+      "offset": 422037,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Vowel4": {
+      "offset": 422937,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Vowel5": {
+      "offset": 423837,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Vowel6": {
+      "offset": 424737,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Vowel7": {
+      "offset": 425637,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Vowel8": {
+      "offset": 426537,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire1": {
+      "offset": 427437,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire2": {
+      "offset": 428337,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire3": {
+      "offset": 429237,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire4": {
+      "offset": 430137,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire5": {
+      "offset": 431037,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire6": {
+      "offset": 431937,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire7": {
+      "offset": 432837,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Wire8": {
+      "offset": 433737,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase1": {
+      "offset": 434637,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase2": {
+      "offset": 435537,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase3": {
+      "offset": 436437,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase4": {
+      "offset": 437337,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase5": {
+      "offset": 438237,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase6": {
+      "offset": 439137,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase7": {
+      "offset": 440037,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Phase8": {
+      "offset": 440937,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse1": {
+      "offset": 441837,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse2": {
+      "offset": 442737,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse3": {
+      "offset": 443637,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse4": {
+      "offset": 444537,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse5": {
+      "offset": 445437,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse6": {
+      "offset": 446337,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse7": {
+      "offset": 447237,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pulse8": {
+      "offset": 448137,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe1": {
+      "offset": 449037,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe2": {
+      "offset": 449937,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe3": {
+      "offset": 450837,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe4": {
+      "offset": 451737,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe5": {
+      "offset": 452637,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe6": {
+      "offset": 453537,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe7": {
+      "offset": 454437,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pipe8": {
+      "offset": 455337,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass1": {
+      "offset": 456237,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass2": {
+      "offset": 457137,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass3": {
+      "offset": 458037,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass4": {
+      "offset": 458937,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass5": {
+      "offset": 459837,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass6": {
+      "offset": 460737,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass7": {
+      "offset": 461637,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Glass8": {
+      "offset": 462537,
+      "samples": 600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 0,
+      "loopEndExclusive": 600
+    },
+    "Pluck1": {
+      "offset": 463437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pluck2": {
+      "offset": 464637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pluck3": {
+      "offset": 465837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pluck4": {
+      "offset": 467037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pluck5": {
+      "offset": 468237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pluck6": {
+      "offset": 469437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pluck7": {
+      "offset": 470637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pluck8": {
+      "offset": 471837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy1": {
+      "offset": 473037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy2": {
+      "offset": 474237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy3": {
+      "offset": 475437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy4": {
+      "offset": 476637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy5": {
+      "offset": 477837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy6": {
+      "offset": 479037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy7": {
+      "offset": 480237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Alloy8": {
+      "offset": 481437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath1": {
+      "offset": 482637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath2": {
+      "offset": 483837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath3": {
+      "offset": 485037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath4": {
+      "offset": 486237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath5": {
+      "offset": 487437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath6": {
+      "offset": 488637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath7": {
+      "offset": 489837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Breath8": {
+      "offset": 491037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike1": {
+      "offset": 492237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike2": {
+      "offset": 493437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike3": {
+      "offset": 494637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike4": {
+      "offset": 495837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike5": {
+      "offset": 497037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike6": {
+      "offset": 498237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike7": {
+      "offset": 499437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Strike8": {
+      "offset": 500637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit1": {
+      "offset": 501837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit2": {
+      "offset": 503037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit3": {
+      "offset": 504237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit4": {
+      "offset": 505437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit5": {
+      "offset": 506637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit6": {
+      "offset": 507837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit7": {
+      "offset": 509037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Circuit8": {
+      "offset": 510237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water1": {
+      "offset": 511437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water2": {
+      "offset": 512637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water3": {
+      "offset": 513837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water4": {
+      "offset": 515037,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water5": {
+      "offset": 516237,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water6": {
+      "offset": 517437,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water7": {
+      "offset": 518637,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Water8": {
+      "offset": 519837,
+      "samples": 800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": null,
+      "loopEndExclusive": null
+    }
+  }
+}

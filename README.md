@@ -1,7 +1,34 @@
-# Muistikuva · ROM 01
+# Muistikuva 0.3.0 · MK-128
 
-Kokeellinen nelikerroksinen PCM-syntikka. C++17-äänimoottori ja komentorivirenderöijä, ei vielä VST3-versiota. Yksi Voice vastaa yhtä nuottia. Lukunopeus seuraa mitattua perustaajuutta. Lineaarinen interpolointi jättää korkeisiin ääniin tarkoituksella hieman karheutta.
+Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3, 64 ohjelmaa ja 128 aaltoa. 512 KiB ROM on mukana kummassakin binaarissa. [Äänilähteet](SOURCES.md)
 
+## Windows x64
+
+Pura Actions-paketti. Avaa Muistikuva.exe ja valitse Options-valikosta äänilaite sekä MIDI-tulo. Voit myös soittaa hiirellä. Kopioi koko Muistikuva.vst3-kansio VST3-hakemistoon ja skannaa pluginit uudelleen. Paikallinen käännös onnistuu build.bat-tiedostolla. Tarvitset Gitin, CMake 3.22+ ja Visual Studion C++-työkalut. Ensimmäinen käännös lataa JUCE-riippuvuuden.
+
+## Soittaminen
+
+* BANK SELECT valitsee pankin A–H, PROGRAM paikan 01–08. Valinta lataa tehdasasetukset heti. Tallenna omat säädöt DAW-projektiin ennen vaihtoa.
+* TONE tai LCD:n rivi valitsee kerroksen. WAVE, ENV, FILTER, MOD ja MOTION ovat kerroskohtaisia. MASTER, EFFECTS ja SYSTEM ovat yhteisiä. Vedä nuppia ylös tai alas, käytä rullaa tai pidä Shift pohjassa hienosäätöön. Oikea painike palauttaa tavallisen nupin tehdasarvoon. Wave- ja Cross-valinnat avautuvat valikkona.
+* WAVE asettaa näytteen, äänenvoimakkuuden, transponoinnin, hienovireen sentteinä, panoroinnin, aloitusviiveen ja nuottialueen. ENV sisältää vahvistimen ADSR:n, vireverhon ja voimakkuusalueen. Ajat ovat millisekunteja. FILTER on resonoiva alipäästö omalla verhokäyrällä.
+* MOD sisältää kaksi LFO:ta sekä kerroksen modulaatioreitin. MASTER lisää toisen reitin kaikkiin kerroksiin. Lähteitä ovat LFO:t, modulaatiopyörä, kosketusvoima, sävelkorkeus ja suodinverho. Kohteita ovat vire, suodin, taso, panorointi ja vektorin X.
+* MOD-sivun Vector vaihtaa aallon nelikulmaiseen vektoritaulukkoon. Kahva liikuttaa kaikkia vektorikerroksia. MOTION-sivun XY time 0 antaa käsiohjauksen. Muut arvot kiertävät kahvan ympärillä. Kulmissa ovat huilu, viulu, torvi ja kuoro. Kahvan reittiä ei vielä voi nauhoittaa.
+* MOTION sisältää myös ristisilmukan (Cross), vaelluksen (Wander) ja osoitebitin vaihdon (Fault). Aaltovalinta, viive, kosketusalueet, Cross-kohde ja Vector-kytkin tulevat käyttöön seuraavasta nuotista.
+* MASTER säätää Lomitusta, Jälkikuvaa ja harmonista kaikua. 32 äänen kiintiöön lasketaan myös kaiun kolme lisäiskua, joten täydellä kaiulla mahtuu kahdeksan yhtäaikaista kosketusta. EFFECTS sisältää choruksen, ensemblen, symphonicin, stereoviiveen, hallin, kaikuportin ja lähtökvantisoinnin. SYSTEM säätää mm. stereoleveyttä ja kosketusherkkyyttä.
+
+## Lähdekoodi ja testit
+
+```sh
+cmake -S . -B build -DPANEL_TEST=ON
+cmake --build build --config Release --parallel 3
+ctest --test-dir build -C Release --output-on-failure
+```
+
+panel-ohjelma tarkistaa MIDI-ajoituksen ja tilan palautuksen sekä tallentaa editorin kuvan 125 prosentin koossa. Testit voi ajaa myös ilman JUCEa kääntämällä tests.cpp ja checkbank.cpp erikseen C++17-kääntäjällä. Testien työhakemisto on projektin juuri.
+
+ROM 02:n uudelleenrakennus tapahtuu ajamalla järjestyksessä get.py, getextra.py ja expand.py. Valmiin soittimen käännös ei tarvitse Pythonia. ROM 01:n alkuperäiset esimerkit käyttävät omaa 48 kHz:n koesoitintaan. Uudet tehdasohjelmat ovat erillisiä sovituksia samoista ideoista.
+
+## ROM 01 · alkuperäinen koepenkki
 128 KiB ROM sisältää 11 monoaaltoa 22 050 Hz:n taajuudella. Kaksi 12-bittistä näytettä vie kolme tavua. Kartta ja silmukoiden alkuindeksit löytyvät tiedostosta bank/map.json. Silmukka jatkuu aallon loppuun. [Äänilähteet](SOURCES.md)
 
 * Lomitus (weave) vuorottelee kerrosten 2 ja 3 voimakkuuksia. Kovempi kosketus nopeuttaa liikettä. Molemmat lukupäät jatkavat kulkuaan omassa vireessään.

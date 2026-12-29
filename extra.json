@@ -1,0 +1,86 @@
+{
+  "Cello": [
+    "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+    "76df6b474aff133b2ac9d96bf2466cb6fd865c72"
+  ],
+  "Bass": [
+    "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav",
+    "7cf00f069ec3bcd2168ab3bf323528ccad07444c"
+  ],
+  "Viola": [
+    "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v2_1.wav",
+    "b479361fe3bed076db011092b8d48bca54daf83f"
+  ],
+  "Section": [
+    "Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav",
+    "5960b46c4678a146834594031d0bba1048855102"
+  ],
+  "Trumpet": [
+    "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A2_v2_rr1.wav",
+    "c1426b74117537c0d900ee0f1a50abe9f80b826d"
+  ],
+  "Trombone": [
+    "Brass/OldTrombone/Sustain/Trombone_Sustain_A2_v2_1.wav",
+    "ce6b975667d36f2b39f1af1db683e5f79e366a77"
+  ],
+  "Clarinet": [
+    "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav",
+    "4ab307dd0c82ce0900eb7439bdb8d0a1008d4034"
+  ],
+  "Oboe": [
+    "Woodwinds/Oboe/Sus/Oboe_Sus_A#2_v1_Main.wav",
+    "d1ee9884155ae8a6f67279452de23713f8f8b4e9"
+  ],
+  "Bassoon": [
+    "Woodwinds/Bassoon/sus/PSBassoon_A3_v2_1.wav",
+    "b0056a9582d14d97ca93d3c0b3b67637ad444bfe"
+  ],
+  "Piano": [
+    "Keys/Upright Piano/Player_dyn2_rr1_022.wav",
+    "521353ee671854c74478c330df9195d17261193c"
+  ],
+  "Organ": [
+    "Keys/Organ/Quiet/NT5_Man3Quiet_122_rr1.wav",
+    "674ed832a1540ba7c881fa6e8a584c4a324bdcc4"
+  ],
+  "Xylo": [
+    "Percussion/Xylo/Xylo_Medium_C4_ff_01_far.wav",
+    "af5c4ea6431fc38aa5049cd202dde9e58102e6b7"
+  ],
+  "Tuba": [
+    "Brass/Tuba/sus/Tuba3_sus_A#0_v2_rr1_Mid.wav",
+    "3a917152f57e9348c9dbbfaa3e072647bd76c5f7"
+  ],
+  "Piccolo": [
+    "Woodwinds/Piccolo/Sus/piccolo_C5_sustain1.wav",
+    "512edafd9a2c4825dad35a887eb742bdd161f9b9"
+  ],
+  "BrakeDrum1": [
+    "Percussion/BrakeDrum1_Hammer_v1_Sum.wav",
+    "7a36432bb2abf6515f84d4e31f63b3c41deed911"
+  ],
+  "BellTree": [
+    "Percussion/BellTree_Stroke1_v1_Sum.wav",
+    "4ae81aa1cee673cd7be162419b752301669a3d2d"
+  ],
+  "Claves1": [
+    "Percussion/Claves1_Hit_v1_rr1_Sum.wav",
+    "e5a416a1a5a1b85fb57fc2c3035895a540368586"
+  ],
+  "Conga": [
+    "Percussion/Conga-HitN_v1_rr1_Sum.wav",
+    "16a927b7771ee7a512d6d6c4906aa3086bc867f2"
+  ],
+  "Triangle": [
+    "Percussion/Triangle3-HitFM_v1_rr1_Sum.wav",
+    "e7e6c32d6910c46b270af65c875321d299bbd014"
+  ],
+  "Gong": [
+    "Miscellania Raw/Misc 1/cymb_gong.wav",
+    "02b582712578a8673b0d9b58617b9a385bfc3476"
+  ],
+  "Tambourine": [
+    "VSCO 1 Percussion/varWood/tambourine_Down.wav",
+    "4c08e52bb7d88e0d6bb10156fd3e016b35f6d0c0"
+  ]
+}

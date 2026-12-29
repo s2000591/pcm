@@ -11,11 +11,13 @@ constexpr double rate=48000, tau=6.283185307179586;
 struct Wave { int offset,n,loop; double hz; };
 #include "Waves.inc"
 struct Rom {
-    std::array<unsigned char,131072> data{};
+    std::array<unsigned char,524288> data{};
+    Rom(const void* bytes,size_t size){if(size!=data.size())throw std::runtime_error("ROM02 size");std::copy_n(static_cast<const unsigned char*>(bytes),size,data.begin());}
     explicit Rom(const std::string& path){
         std::ifstream f(path,std::ios::binary);
-        if(!f.read(reinterpret_cast<char*>(data.data()),data.size())||f.peek()!=EOF)
-            throw std::runtime_error("Expected a 128 KiB Muistikuva ROM");
+        f.read(reinterpret_cast<char*>(data.data()),data.size());
+        if((f.gcount()!=131072 && f.gcount()!=524288)||f.peek()!=EOF)
+            throw std::runtime_error("Expected a 128 or 512 KiB Muistikuva ROM");
     }
     double get(const Wave& w,int i)const{
         auto b=data.data()+w.offset+(i/2)*3;

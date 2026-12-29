@@ -8,3 +8,6 @@
 *.f32
 __pycache__/
 /motion
+/bank/legacy.inc
+/Muistikuva.png
+/build/
