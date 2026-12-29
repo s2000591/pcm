@@ -48,6 +48,7 @@ struct Motion {
     std::array<Point,4> path{{{0,0},{1,0},{1,1},{0,1}}};
 };
 struct Reader {
+    double fixedOffset=-1,offsetDelta=0;
     double dest=0,step=0,phase=0,cycles=0;
     void init(const Motion& m,double frequency){
         cycles=frequency/rate;
@@ -76,14 +77,18 @@ struct Reader {
         if(m.wander>0 && w.loop>=0 && p>=w.loop){
             double period=22050/w.hz;
             double span=(w.n-w.loop)/period;
-            double d=.5*(1-std::cos(tau*m.hz*t))*std::min(1.,m.wander)*span*.75;
+            double d=fixedOffset>=0 ? fixedOffset : .5*(1-std::cos(tau*m.hz*t))*std::min(1.,m.wander)*span*.75;
             auto tap=[&](int k){
-                double q=w.loop+std::fmod(p-w.loop+k*period,w.n-w.loop);
+                double q=p+k*period;
+                if(q>=w.n)q-=w.n-w.loop;
+                if(q>=w.n)q=w.loop+std::fmod(q-w.loop,w.n-w.loop);
                 return r.read(w,q,0);
             };
-            x+=(tap(int(d))+(tap(int(d)+1)-tap(int(d)))*smooth(d-int(d))-x)
+            double first=tap(int(d));
+            x+=(first+(tap(int(d)+1)-first)*smooth(d-int(d))-x)
                 *smooth((p-w.loop)/period)*smooth((w.n-p)/period);
         }
+        if(fixedOffset>=0)fixedOffset=std::max(0.,fixedOffset+offsetDelta);
         if(m.mask && m.fault>0 && p<w.n){
             auto bit=[&](unsigned j){
                 if(j>=unsigned(w.n))j=w.loop<0?w.n-1:w.loop;

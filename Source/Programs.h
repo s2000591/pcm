@@ -19,12 +19,12 @@ using State=std::array<float,count>;
 constexpr const char* bankNames[]={"Keys","Strings","Winds","Choir","Bells","Bass","Vector","Oddities"};
 struct Recipe {const char* name;int w[4];};
 constexpr Recipe presets[]={
- {"Kuparipiano",{5,9,7,3}},{"Salin seinat",{20,11,7,27}},{"Hotelli",{20,40,9,3}},{"Cembalo",{82,4,54,27}},{"Katedraali",{21,66,64,6}},{"Yovuoro",{42,9,21,29}},{"Kasettipiano",{20,36,45,97}},{"Kipina",{22,20,47,2}},
- {"Saaristo",{4,7,2,8}},{"Kamari",{14,13,11,2}},{"Sellot",{11,12,13,99}},{"Jousimatto",{14,7,14,32}},{"Sointisilta",{13,2,16,34}},{"Pakkasyo",{2,14,0,73}},{"Valokaari",{3,2,1,7}},{"Konserttisali",{14,11,14,11}},
+ {"Kuparipiano",{5,9,7,3}},{"Salin seinat",{20,11,7,27}},{"Hotelli",{20,40,9,3}},{"Cembalo",{82,4,54,27}},{"Katedraali",{21,66,64,6}},{"Yövuoro",{42,9,21,29}},{"Kasettipiano",{20,36,45,97}},{"Kipinä",{22,20,47,2}},
+ {"Saaristo",{4,7,2,8}},{"Kamari",{14,13,11,2}},{"Sellot",{11,12,13,99}},{"Jousimatto",{14,7,14,32}},{"Sointisilta",{13,2,16,34}},{"Pakkasyö",{2,14,0,73}},{"Valokaari",{3,2,1,7}},{"Konserttisali",{14,11,14,11}},
  {"Lasihuilu",{4,0,10,3}},{"Satama",{16,1,23,56}},{"Big band",{15,16,15,1}},{"Sumutorvi",{1,23,17,98}},{"Puupuhaltimet",{18,17,19,0}},{"Pilli",{24,0,96,10}},{"Fagotti",{19,12,17,28}},{"Syntikkavaski",{56,15,7,52}},
- {"Taivaanranta",{3,8,2,0}},{"Kappeli",{32,34,11,21}},{"Aamuhenki",{97,8,36,0}},{"Yoradio",{6,1,8,7}},{"Tenorit",{37,35,16,34}},{"Merisumu",{8,0,14,120}},{"Kuulas",{39,33,73,14}},{"Varjo",{98,32,12,23}},
- {"Jaatikko",{3,73,34,29}},{"Lasipuu",{26,76,3,4}},{"Marimba",{5,80,28,64}},{"Pronssi",{25,88,45,1}},{"Kellotorni",{29,75,90,11}},{"Posliini",{22,3,79,66}},{"Putket",{72,19,26,67}},{"Helina",{31,74,3,8}},
- {"Kontra",{12,81,4,11}},{"Lankabasso",{86,9,41,12}},{"Porras",{48,56,28,7}},{"Pulssi",{58,62,7,104}},{"Nylon",{4,80,84,66}},{"Kumi",{52,23,28,64}},{"Kitara",{85,4,43,82}},{"Yolinja",{7,12,46,16}},
+ {"Taivaanranta",{3,8,2,0}},{"Kappeli",{32,34,11,21}},{"Aamuhenki",{97,8,36,0}},{"Yöradio",{6,1,8,7}},{"Tenorit",{37,35,16,34}},{"Merisumu",{8,0,14,120}},{"Kuulas",{39,33,73,14}},{"Varjo",{98,32,12,23}},
+ {"Jäätikkö",{3,73,34,29}},{"Lasipuu",{26,76,3,4}},{"Marimba",{5,80,28,64}},{"Pronssi",{25,88,45,1}},{"Kellotorni",{29,75,90,11}},{"Posliini",{22,3,79,66}},{"Putket",{72,19,26,67}},{"Helinä",{31,74,3,8}},
+ {"Kontra",{12,81,4,11}},{"Lankabasso",{86,9,41,12}},{"Porras",{48,56,28,7}},{"Pulssi",{58,62,7,104}},{"Nylon",{4,80,84,66}},{"Kumi",{52,23,28,64}},{"Kitara",{85,4,43,82}},{"Yölinja",{7,12,46,16}},
  {"Iltavuoro",{4,0,2,8}},{"Napapiiri",{3,14,1,36}},{"Revontulet",{8,32,74,7}},{"Horisontti",{1,0,11,13}},{"Kide",{22,72,8,33}},{"Avara",{14,21,32,0}},{"Majakka",{23,66,1,96}},{"Rantavesi",{124,4,0,8}},
  {"Katkos",{112,9,3,6}},{"Teleksi",{116,41,27,64}},{"Vesitorni",{127,120,88,8}},{"Ruoste",{30,16,93,12}},{"Ratas",{25,113,28,62}},{"Linnusto",{122,24,101,0}},{"Muistivirhe",{9,45,7,119}},{"Avaruusradio",{102,37,77,1}}
 };

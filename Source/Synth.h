@@ -113,13 +113,19 @@ struct Synth {
     auto& m=v.m;
     if(m.target>=0)v.r.step=22050*v.r.cycles/waves[m.target].hz;
     m.wander=.01*a[34];m.hz=.01*a[35];m.fault=a[36]*.01;
+    auto w=waves[v.w];
+    if(m.wander>0&&w.loop>=0){
+        const double a=tau*m.hz,span=(w.n-w.loop)*w.hz/22050*.375*m.wander;
+        v.r.fixedOffset=span*(1-std::cos(a*t));
+        v.r.offsetDelta=(span*(1-std::cos(a*(t+16/sr)))-v.r.fixedOffset)/16;
+    }
     double x=p[176]*.01+dest[4],y=p[177]*.01,depth=a[38]?a[39]*.005:0;
     m.seconds=std::max(.1,a[38]*.1);
     m.path={{{x-depth,y-depth},{x+depth,y-depth},{x+depth,y+depth},{x-depth,y+depth}}};
     double hz=a[16]*std::exp2((a[18]*v.fe+p[179]+a[23]*.01*(n.key-60)+dest[1]*36)/12);
     v.g=std::tan(.5*tau*limit(hz/sr,.0002,.42));v.damp=1.6-.015*a[17];
     v.pan=limit((n.tap?(n.tap==1?-.52:.48):a[4]*.01)+dest[3],-1,1);
-    double weave=std::sin(t*tau*(.45+n.vel*2.6))*p[160]*.01;
+    double weave=p[160]==0?0:std::sin(t*tau*(.45+n.vel*2.6))*p[160]*.01;
     v.amp=(n.tap?p[162]*.006*std::pow(.7,n.tap-1):a[1]*.01)*(1-(1-n.vel)*p[183]*.01)
         *limit(1+lfo*a[27]*.01+dest[2],0,2)*(i==1?1+weave:i==2?1-weave:1);
     v.rel=std::exp(-6900/(sr*(n.tap?830:a[11])));v.frel=std::exp(-6900/(sr*a[22]));

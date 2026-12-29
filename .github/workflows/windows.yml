@@ -11,11 +11,14 @@ jobs:
       - run: cmake --build build --config Release --parallel 3
       - run: ctest --test-dir build -C Release --output-on-failure
       - run: ./build/Release/panel.exe
+      - name: Package
+        run: |
+          New-Item -ItemType Directory -Path kit
+          Copy-Item build/Muistikuva_artefacts/Release/Standalone/Muistikuva.exe kit/
+          Copy-Item -Recurse build/Muistikuva_artefacts/Release/VST3/Muistikuva.vst3 kit/
+          Copy-Item Muistikuva.png,README.md,SOURCES.md kit/
       - uses: actions/upload-artifact@v4
         with:
           name: Muistikuva-0.3.0-Windows-x64
-          path: |
-            build/Muistikuva_artefacts/Release/Standalone/Muistikuva.exe
-            build/Muistikuva_artefacts/Release/VST3/Muistikuva.vst3/
-            Muistikuva.png
+          path: kit/
           if-no-files-found: error
