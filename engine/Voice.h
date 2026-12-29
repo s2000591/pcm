@@ -32,9 +32,11 @@ struct Rom {
         double v=a+(phase-i)*(b-a);phase+=speed;return v;
     }
 };
+#include "Motion.inc"
 struct Layer {
     int wave=-1;
     double level=0,st=0,pan=0,attack=.005,decay=0,release=.6;
+    Motion motion{};
 };
 struct Patch {
     const char* name;
@@ -47,6 +49,7 @@ struct Voice {
     Patch patch;
     struct Part {double phase=0,inc=0,env=0,fall=1,rel=1,att=1;};
     std::array<Part,4> parts{};
+    std::array<Reader,4> readers{};
     double split[3]{},memory[4]{},colour[4]{1,1,1,1},filters[2][3]{},low[2]{};
     double speed,lp;
     int64_t frame=0;
@@ -61,6 +64,7 @@ struct Voice {
             auto& v=parts[i];
             a.level*=vel;
             v.inc=22050./rate*hz/waves[a.wave].hz*std::exp2(a.st/12.);
+            readers[i].init(a.motion,hz*std::exp2(a.st/12.));
             v.fall=a.decay>0?std::exp(-1./(rate*a.decay)):1;
             v.rel=std::exp(-5./(rate*a.release));
             v.att=1./std::max(1.,a.attack*rate);
@@ -82,7 +86,7 @@ struct Voice {
             if(released)v.env*=v.rel;
             else if(frame==0||frame<rate*a.attack)v.env=std::min(1.,v.env+v.att);
             else v.env*=v.fall;
-            double x=rom.read(waves[a.wave],v.phase,v.inc)*v.env;
+            double x=readers[i].tick(rom,a.motion,waves[a.wave],v.phase,v.inc,frame/rate)*v.env;
             if(i==0 && frame<hold){
                 auto b=bands(x,split);
                 double sum=0;

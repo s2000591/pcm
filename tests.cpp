@@ -1,3 +1,4 @@
+#include "engine/Echo.h"
 #include "engine/Voice.h"
 using namespace pcm;
 int main(){
@@ -20,5 +21,31 @@ int main(){
             }
         }
         if(energy<.001 || ((v.patch.weave || v.patch.imprint) && delta<.001))return 4;
+    }
+    VectorBank bank(r);
+    for(int id=0;id<4;id++){
+        auto p=patches[6];
+        auto& m=p.layers[0].motion;
+        if(id==0)m.target=voice;
+        if(id==1)m.wander=1;
+        if(id==2){m.bank=&bank;m.seconds=.27;}
+        if(id==3){m.mask=1024;m.fault=.5;}
+        Voice a(r,p,72,.8),b(r,patches[6],72,.8);
+        double diff=0;
+        for(int i=0;i<96000;i++){
+            double x=a.tick()[0],y=b.tick()[0];
+            if(!std::isfinite(x))return 5;
+            diff+=std::abs(x-y);
+        }
+        if(diff<1)return 6;
+    }
+    std::array<Tap,4> taps{};
+    taps[2]={.25,7,.5,patches[6]};
+    Echo echo(r,60,1,taps);
+    Voice ref(r,patches[6],67,.5);
+    for(int i=0;i<48000;i++){
+        if(i==1000)echo.noteOff();
+        if(i==13000)ref.noteOff();
+        if(echo.tick()!=(i<12000?std::array<double,2>{}:ref.tick()))return 7;
     }
 }

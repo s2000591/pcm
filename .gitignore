@@ -7,3 +7,4 @@
 *.exe
 *.f32
 __pycache__/
+/motion
