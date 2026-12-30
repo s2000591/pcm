@@ -6,7 +6,7 @@ struct VectorBank {
         for(int i=0;i<4;i++){
             int id=sources[i];
             if(id<0 || id>=int(std::size(waves)))throw std::invalid_argument("vector wave");
-            auto w=waves[id];
+            auto w=rom.table[id];
             // Analyse five cycles with a Hann window. Align partial phases across corners.
             int len=std::min(w.n,int(5*22050/w.hz));
             int start=std::max(0,(w.loop>=0?w.loop:0)+(w.n-std::max(0,w.loop)-len)/2);
@@ -50,13 +50,13 @@ struct Motion {
 struct Reader {
     double fixedOffset=-1,offsetDelta=0;
     double dest=0,step=0,phase=0,cycles=0;
-    void init(const Motion& m,double frequency){
+    void init(const Motion& m,double frequency,const Wave* table=waves){
         cycles=frequency/rate;
         if(m.target>=0){
-            if(m.target>=int(std::size(waves))||waves[m.target].loop<0)
+            if(m.target>=int(std::size(waves))||table[m.target].loop<0)
                 throw std::invalid_argument("sustained target required");
-            dest=waves[m.target].loop;
-            step=cycles*22050/waves[m.target].hz;
+            dest=table[m.target].loop;
+            step=cycles*22050/table[m.target].hz;
         }
     }
     static double smooth(double u){
@@ -100,7 +100,7 @@ struct Reader {
             x+=std::min(1.,m.fault)*(z-x);
         }
         if(m.target>=0 && t>=m.start){
-            double y=r.read(waves[m.target],dest,step);
+            double y=r.read(r.table[m.target],dest,step);
             x+=(y-x)*smooth((t-m.start)/std::max(.001,m.duration));
         }
         return x;

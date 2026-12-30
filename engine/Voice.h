@@ -10,13 +10,15 @@ namespace pcm {
 constexpr double rate=48000, tau=6.283185307179586;
 struct Wave { int offset,n,loop; double hz; };
 #include "Waves.inc"
+#include "EuroWaves.inc"
 struct Rom {
     std::array<unsigned char,524288> data{};
-    Rom(const void* bytes,size_t size){if(size!=data.size())throw std::runtime_error("ROM02 size");std::copy_n(static_cast<const unsigned char*>(bytes),size,data.begin());}
-    explicit Rom(const std::string& path){
+    const Wave* const table;
+    Rom(const void* bytes,size_t size,const Wave* map=waves):table(map){if(size!=data.size())throw std::runtime_error("ROM size");std::copy_n(static_cast<const unsigned char*>(bytes),size,data.begin());}
+    explicit Rom(const std::string& path,const Wave* map=waves):table(map){
         std::ifstream f(path,std::ios::binary);
         f.read(reinterpret_cast<char*>(data.data()),data.size());
-        if((f.gcount()!=131072 && f.gcount()!=524288)||f.peek()!=EOF)
+        if(((map!=waves||f.gcount()!=131072) && f.gcount()!=524288)||f.peek()!=EOF)
             throw std::runtime_error("Expected a 128 or 512 KiB Muistikuva ROM");
     }
     double get(const Wave& w,int i)const{
@@ -65,8 +67,8 @@ struct Voice {
             auto& a=patch.layers[i];if(a.wave<0)continue;
             auto& v=parts[i];
             a.level*=vel;
-            v.inc=22050./rate*hz/waves[a.wave].hz*std::exp2(a.st/12.);
-            readers[i].init(a.motion,hz*std::exp2(a.st/12.));
+            v.inc=22050./rate*hz/rom.table[a.wave].hz*std::exp2(a.st/12.);
+            readers[i].init(a.motion,hz*std::exp2(a.st/12.),rom.table);
             v.fall=a.decay>0?std::exp(-1./(rate*a.decay)):1;
             v.rel=std::exp(-5./(rate*a.release));
             v.att=1./std::max(1.,a.attack*rate);
@@ -88,7 +90,7 @@ struct Voice {
             if(released)v.env*=v.rel;
             else if(frame==0||frame<rate*a.attack)v.env=std::min(1.,v.env+v.att);
             else v.env*=v.fall;
-            double x=readers[i].tick(rom,a.motion,waves[a.wave],v.phase,v.inc,frame/rate)*v.env;
+            double x=readers[i].tick(rom,a.motion,rom.table[a.wave],v.phase,v.inc,frame/rate)*v.env;
             if(i==0 && frame<hold){
                 auto b=bands(x,split);
                 double sum=0;

@@ -67,7 +67,13 @@ struct Synth {
  double sr=48000,bend[16]{},wheel[16]{};
  bool pedal[16]{};
  int64_t serial=0;
- explicit Synth(const Rom& r):rom(r),vectors(r){}
+ explicit Synth(const Rom& r):rom(r),vectors(r,r.table==euroWaves?std::array<int,4>{1,48,32,73}:std::array<int,4>{flute,vln,horn,voice}){}
+ void clearTails(){
+    std::fill(fx.buf.begin(),fx.buf.end(),Stereo{});
+    for(auto& line:fx.tank)std::fill(line.begin(),line.end(),0.);
+    for(auto& sample:fx.z)sample=0;
+    fx.gate=0;fx.phase=0;
+ }
  void reset(){for(auto& n:notes)n.key=-1;for(int i=0;i<16;i++){pedal[i]=false;wheel[i]=bend[i]=0;}}
  void init(double fs){sr=fs;fx.init(fs);reset();}
  void down(int key,double vel,int ch){
@@ -85,11 +91,11 @@ struct Synth {
             v.start=int((tap?tap*p[163]:a[5])*.001*sr);
             auto& m=v.m;
             if(!tap){
-                if(a[32]>0&&waves[int(a[32])-1].loop>=0)m.target=int(a[32])-1;
+                if(a[32]>0&&rom.table[int(a[32])-1].loop>=0)m.target=int(a[32])-1;
                 m.start=.04;m.duration=.001*a[33];m.mask=1u<<int(a[37]);
                 if(a[31])m.bank=&vectors;
             }
-            v.r.init(m,440);
+            v.r.init(m,440,rom.table);
         }
     }
  }
@@ -108,12 +114,12 @@ struct Synth {
     for(auto ptr:{a+28,static_cast<const float*>(p.data()+164)})dest[int(ptr[1])]+=source[int(ptr[0])]*ptr[2]*.01;
     double semi=n.key-69+p[182]+(n.tap?std::array<int,4>{0,7,12,4}[n.tap]:a[2]+a[3]*.01)
        +bend[n.channel]*p[178]+a[12]*std::exp(-t*4600/a[13])+vib*a[25]*.01+dest[0]*2;
-    v.freq=440*std::exp2(semi/12);v.inc=22050*v.freq/(sr*waves[v.w].hz);
+    v.freq=440*std::exp2(semi/12);v.inc=22050*v.freq/(sr*rom.table[v.w].hz);
     v.r.cycles=v.freq/sr;
     auto& m=v.m;
-    if(m.target>=0)v.r.step=22050*v.r.cycles/waves[m.target].hz;
+    if(m.target>=0)v.r.step=22050*v.r.cycles/rom.table[m.target].hz;
     m.wander=.01*a[34];m.hz=.01*a[35];m.fault=a[36]*.01;
-    auto w=waves[v.w];
+    auto w=rom.table[v.w];
     if(m.wander>0&&w.loop>=0){
         const double a=tau*m.hz,span=(w.n-w.loop)*w.hz/22050*.375*m.wander;
         v.r.fixedOffset=span*(1-std::cos(a*t));
@@ -149,7 +155,7 @@ struct Synth {
             env(v.fe,a[19],a[20],a[21],v.frel);
             if(ending&&v.env<.0001){v.w=-1;continue;}
             alive=true;
-            double x=v.r.tick(rom,v.m,waves[v.w],v.phase,v.inc,t);
+            double x=v.r.tick(rom,v.m,rom.table[v.w],v.phase,v.inc,t);
             double b=(v.z1+v.g*(x-v.z2))/(1+v.g*(v.g+v.damp));
             double low=v.z2+v.g*b;v.z1=2*b-v.z1;v.z2=2*low-v.z2;
             x=low*v.env*v.amp;

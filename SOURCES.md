@@ -41,3 +41,13 @@ Seuraavat 21 VSCO 2 CE -äänitettä ovat samasta CC0-julkaisusta. Lähteet tark
 * Tambourine · [VSCO 1 Percussion/varWood/tambourine_Down.wav](https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/VSCO%201%20Percussion/varWood/tambourine_Down.wav) · `4c08e52bb7d88e0d6bb10156fd3e016b35f6d0c0`
 
 Loput 96 uutta aaltoa on syntetisoitu expand.py:llä. Esimerkiksi vokaalit ovat synteettisiä.
+
+## ROM 03 · Eurodance
+
+Kaikki 128 aaltoa syntyvät tiedostossa eurodance.py laskennallisesti.
+Pianot yhdistävät vaimenevia osasäveliä ja kohinaa, urut äänikertoja,
+leadit ja stabit vaiheistettuja harmonisia osia, padit hitaita sivukaistoja
+ja näppäilyt vaihemodulaatiota. Rummut ja tehosteet käyttävät virepyyhkäisyjä,
+oskillaattoreita sekä siemenluvulla 1994 alustettua kohinaa. Ohjelmat ovat
+alkuperäisiä nelikerroksisia yhdistelmiä. Ei äänitteitä, kaupallisia ROMeja,
+ulkopuolisia näytteitä eikä kappaleiden osia.

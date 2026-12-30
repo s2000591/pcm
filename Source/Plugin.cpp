@@ -5,7 +5,9 @@ using namespace juce;
 class Memory final: public AudioProcessor {
 public:
  pcm::Rom rom{BinaryData::ROM02_bin,BinaryData::ROM02_binSize};
- mk::Synth synth{rom};
+ pcm::Rom euro{BinaryData::ROM03_bin,BinaryData::ROM03_binSize,pcm::euroWaves};
+ mk::Synth factory{rom},dance{euro};
+ mk::Synth* active=nullptr;
  MidiKeyboardState keys;
  std::atomic<bool> panic{false};
  std::atomic<int> selected{48};
@@ -25,16 +27,16 @@ public:
  bool producesMidi()const override{return false;}
  bool isMidiEffect()const override{return false;}
  double getTailLengthSeconds()const override{return 12;}
- int getNumPrograms()override{return 64;}
+ int getNumPrograms()override{return 128;}
  int getCurrentProgram()override{return selected.load();}
- const String getProgramName(int i)override{return isPositiveAndBelow(i,64)?String::fromUTF8(mk::presets[i].name):String();}
+ const String getProgramName(int i)override{return isPositiveAndBelow(i,128)?String::fromUTF8(i<64?mk::presets[i].name:mk::euroPresets[i-64].name):String();}
  void changeProgramName(int,const String&)override{}
  int value(int i)const{return param[i]->get();}
  void put(int i,int v){
     auto* a=param[i];a->setValueNotifyingHost(a->convertTo0to1(float(jlimit(int(mk::def(i).lo),int(mk::def(i).hi),v))));
  }
  void setCurrentProgram(int i)override{
-    if(!isPositiveAndBelow(i,64))return;
+    if(!isPositiveAndBelow(i,128))return;
     auto values=mk::program(i);for(int j=0;j<mk::count;j++)put(j,int(values[j]));selected=i;
  }
  void getStateInformation(MemoryBlock& b)override{
@@ -45,14 +47,18 @@ public:
     if(bytes!=4*(mk::count+2))return;
     MemoryInputStream in(data,size_t(bytes),false);
     if(in.readInt()!=0x4d4b3033)return;
-    selected=jlimit(0,63,in.readInt());
+    selected=jlimit(0,127,in.readInt());
     for(int j=0;j<mk::count;j++)put(j,in.readInt());
  }
  bool isBusesLayoutSupported(const BusesLayout& l)const override{return l.getMainOutputChannelSet()==AudioChannelSet::stereo();}
- void prepareToPlay(double fs,int)override{synth.init(fs);keys.reset();}
- void releaseResources()override{synth.reset();}
+ void prepareToPlay(double fs,int)override{factory.init(fs);dance.init(fs);active=nullptr;keys.reset();}
+ void releaseResources()override{factory.reset();dance.reset();}
  void processBlock(AudioBuffer<float>& b,MidiBuffer& midi)override{
     ScopedNoDenormals no;
+    auto& synth=selected.load()>=64?dance:factory;
+    if(active!=&synth){
+        synth.reset();synth.clearTails();active=&synth;
+    }
     if(panic.exchange(false))synth.reset();
     for(int i=0;i<mk::count;i++)synth.p[i]=float(value(i));
     int len=b.getNumSamples();keys.processNextMidiBuffer(midi,0,len,true);

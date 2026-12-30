@@ -1,0 +1,1158 @@
+{
+  "rate": 22050,
+  "usedBytes": 522750,
+  "waves": {
+    "Flyygeli": {
+      "offset": 0,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "HousePiano": {
+      "offset": 6150,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Kide": {
+      "offset": 12300,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Puu": {
+      "offset": 18450,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Lasivasara": {
+      "offset": 24600,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "NeonPiano": {
+      "offset": 30750,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Saluuna": {
+      "offset": 36900,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Hopea": {
+      "offset": 43050,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Ivory": {
+      "offset": 49200,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Hammer": {
+      "offset": 55350,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Kuori": {
+      "offset": 61500,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Helmi": {
+      "offset": 67650,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Digipiano": {
+      "offset": 73800,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Kellot": {
+      "offset": 79950,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Vase": {
+      "offset": 86100,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Huopa": {
+      "offset": 92250,
+      "samples": 4100,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 3100,
+      "loopEndExclusive": 4100
+    },
+    "Sub": {
+      "offset": 98400,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Drawbar": {
+      "offset": 100200,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Nokka": {
+      "offset": 102000,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Jalka": {
+      "offset": 103800,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Putki": {
+      "offset": 105600,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Klonk": {
+      "offset": 107400,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Quinto": {
+      "offset": 109200,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Positiivi": {
+      "offset": 111000,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Kumibasso": {
+      "offset": 112800,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Neliö": {
+      "offset": 114600,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Taajuus": {
+      "offset": 116400,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Kovakumi": {
+      "offset": 118200,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "JunoHumu": {
+      "offset": 120000,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Kolo": {
+      "offset": 121800,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Porras": {
+      "offset": 123600,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Särö": {
+      "offset": 125400,
+      "samples": 1200,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Messinki": {
+      "offset": 127200,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Torvet": {
+      "offset": 129900,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Paraati": {
+      "offset": 132600,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Kupari": {
+      "offset": 135300,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Raita": {
+      "offset": 138000,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Ruutu": {
+      "offset": 140700,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Radio": {
+      "offset": 143400,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Saha": {
+      "offset": 146100,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Orkesteri": {
+      "offset": 148800,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Tutti": {
+      "offset": 151500,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Kaikuisku": {
+      "offset": 154200,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Huuto": {
+      "offset": 156900,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Säde": {
+      "offset": 159600,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Kuuma": {
+      "offset": 162300,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Räpsäys": {
+      "offset": 165000,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Salama": {
+      "offset": 167700,
+      "samples": 1800,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 1000,
+      "loopEndExclusive": 1800
+    },
+    "Soihtu": {
+      "offset": 170400,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Viilto": {
+      "offset": 172200,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Huilusaha": {
+      "offset": 174000,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Laseri": {
+      "offset": 175800,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Tappi": {
+      "offset": 177600,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Merisaha": {
+      "offset": 179400,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Leveä": {
+      "offset": 181200,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Kapea": {
+      "offset": 183000,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Kidepulssi": {
+      "offset": 184800,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Vihellys": {
+      "offset": 186600,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Kaksonen": {
+      "offset": 188400,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Synkka": {
+      "offset": 190200,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Jääpuikko": {
+      "offset": 192000,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Reuna": {
+      "offset": 193800,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Vinku": {
+      "offset": 195600,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Kajo": {
+      "offset": 197400,
+      "samples": 1200,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 1200
+    },
+    "Yöjuna": {
+      "offset": 199200,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Pouta": {
+      "offset": 204600,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Valssi": {
+      "offset": 210000,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Sumu": {
+      "offset": 215400,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Kuulas": {
+      "offset": 220800,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Satelliitti": {
+      "offset": 226200,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Terassi": {
+      "offset": 231600,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Aamu": {
+      "offset": 237000,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Hohde": {
+      "offset": 242400,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "KuoroA": {
+      "offset": 247800,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "KuoroU": {
+      "offset": 253200,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "KuoroI": {
+      "offset": 258600,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Narut": {
+      "offset": 264000,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Katsomo": {
+      "offset": 269400,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Ranta": {
+      "offset": 274800,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Talvi": {
+      "offset": 280200,
+      "samples": 3600,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 400,
+      "loopEndExclusive": 3600
+    },
+    "Kipinä": {
+      "offset": 285600,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Laserharppu": {
+      "offset": 287700,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Tina": {
+      "offset": 289800,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Kaikuavain": {
+      "offset": 291900,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Plink": {
+      "offset": 294000,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Tähti": {
+      "offset": 296100,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Kello": {
+      "offset": 298200,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Pullo": {
+      "offset": 300300,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Siru": {
+      "offset": 302400,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Marimba": {
+      "offset": 304500,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Kitka": {
+      "offset": 306600,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Kimalle": {
+      "offset": 308700,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Kimalainen": {
+      "offset": 310800,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Tippa": {
+      "offset": 312900,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Vesi": {
+      "offset": 315000,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Sade": {
+      "offset": 317100,
+      "samples": 1400,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 800,
+      "loopEndExclusive": 1400
+    },
+    "Club1": {
+      "offset": 319200,
+      "samples": 6900,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Club2": {
+      "offset": 329550,
+      "samples": 4200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Club3": {
+      "offset": 335850,
+      "samples": 3800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Club4": {
+      "offset": 341550,
+      "samples": 1800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Rave1": {
+      "offset": 344250,
+      "samples": 6900,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Rave2": {
+      "offset": 354600,
+      "samples": 4200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Rave3": {
+      "offset": 360900,
+      "samples": 3800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Rave4": {
+      "offset": 366600,
+      "samples": 5600,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Talo1": {
+      "offset": 375000,
+      "samples": 6900,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Talo2": {
+      "offset": 385350,
+      "samples": 4200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Talo3": {
+      "offset": 391650,
+      "samples": 1800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Talo4": {
+      "offset": 394350,
+      "samples": 2400,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Yö1": {
+      "offset": 397950,
+      "samples": 6900,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Yö2": {
+      "offset": 408300,
+      "samples": 4200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Yö3": {
+      "offset": 414600,
+      "samples": 4000,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Yö4": {
+      "offset": 420600,
+      "samples": 5600,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Taputus1": {
+      "offset": 429000,
+      "samples": 3800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Taputus2": {
+      "offset": 434700,
+      "samples": 3800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Taputus3": {
+      "offset": 440400,
+      "samples": 4200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Taputus4": {
+      "offset": 446700,
+      "samples": 4200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pelti1": {
+      "offset": 453000,
+      "samples": 1800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pelti2": {
+      "offset": 455700,
+      "samples": 1800,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pelti3": {
+      "offset": 458400,
+      "samples": 5600,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Pelti4": {
+      "offset": 466800,
+      "samples": 5600,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Tomit1": {
+      "offset": 475200,
+      "samples": 4000,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Tomit2": {
+      "offset": 481200,
+      "samples": 4000,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Tomit3": {
+      "offset": 487200,
+      "samples": 4000,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Tomit4": {
+      "offset": 493200,
+      "samples": 2400,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Kone1": {
+      "offset": 496800,
+      "samples": 2400,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Kone2": {
+      "offset": 500400,
+      "samples": 2400,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Kone3": {
+      "offset": 504000,
+      "samples": 6200,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    },
+    "Kone4": {
+      "offset": 513300,
+      "samples": 6300,
+      "root": 60,
+      "tune": 0,
+      "hz": 261.6255653005986,
+      "loopStart": null,
+      "loopEndExclusive": null
+    }
+  }
+}

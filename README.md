@@ -1,6 +1,36 @@
-# Muistikuva 0.3.0 · MK-128
+# Muistikuva 0.4.0 · MK-128
 
-Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3, 64 ohjelmaa ja 128 aaltoa. 512 KiB ROM on mukana kummassakin binaarissa. [Äänilähteet](SOURCES.md)
+Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3, 128 ohjelmaa ja 256 aaltoa. Mukana on kaksi 512 KiB ROM-pankkia. [Äänilähteet](SOURCES.md)
+
+## ROM 03 · Eurodance
+
+Avaa Muistikuva 0.4.0 ja paina näytön alta **ROM 03 EURODANCE**. Ensimmäinen ohjelma on A01 Yövuoro 94. Valitse sitten BANK SELECT A–H ja PROGRAM 01–08. **ROM 02 FACTORY** palauttaa vanhan G01 Iltavuoron. Pankkia vaihtaessasi vapauta koskettimet ensin. Vaihto katkaisee soivat nuotit ja kaiun sekä lataa uuden ohjelman säädöt. Tallenna omat säädöt ennen vaihtoa.
+
+| Pankki | Soundit | Kokeile |
+|---|---|---|
+| A | Pianot | A01 Yövuoro 94, A05 Lasikatto. Kovempi kosketus tuo vasarakerroksen esiin. |
+| B | Urku- ja synabassot | B01 Pomppulinna, B05 Kumipallo. Kokeile lyhyitä iskuja MIDI-nuoteilla 48–60. |
+| C | Stabit | C01 Torvimerkki, C04 Jäähalli. Kokeile lyhyitä sointuja. |
+| D | Leadit | D03 Kaksoissäde, D05 Laservalo. Pitch bend ulottuu oktaaviin. |
+| E | Padit | E02 Yölautta, E08 Auringonnousu. Pidä sointua useita sekunteja. |
+| F | Näppäilyt ja kellot | F04 Valopiste, F06 Avaruuspostia. Viiveet 214 ja 321 ms sopivat noin 140 BPM:n tempoon. |
+| G | Reivi ja efektit | G03 Halli B, G07 Ilotulite. Kokeile Vector-kahvaa ohjelmilla G05–G08. |
+| H | Rummut | Vain neljä merkittyä kosketinta per ohjelma. Katso kartta alta. |
+
+| Ohjelma | MIDI 60 | 61 | 62 | 63 |
+|---|---|---|---|---|
+| H01 Klubi | Kick | Virveli | Taputus | Suljettu hattu |
+| H02 Reivi | Kick | Virveli | Taputus | Avoin hattu |
+| H03 Talo | Kick | Virveli | Suljettu hattu | Lyömäsoitin |
+| H04 Yö | Kick | Virveli | Tom | Avoin hattu |
+| H05 Kädet | Taputus 1 | Taputus 2 | Virveli 1 | Virveli 2 |
+| H06 Pellit | Suljettu 1 | Suljettu 2 | Avoin 1 | Avoin 2 |
+| H07 Tomit | Matala | Keski | Korkea | Lyömäsoitin |
+| H08 Kone | Lyömäsoitin 1 | Lyömäsoitin 2 | Nousu | Pudotus |
+
+ROM 02:n ohjelmaindeksit 0–63, parametrien tunnukset ja arvoalueet säilyvät. Uudet ohjelmat ovat indekseissä 64–127. Uusien ohjelmien palautus vaatii tämän version. Binaari sisältää molemmat pankit. Irrallista ROM-tiedostoa ei avata 0.3.0-versiossa.
+
+Pankin lähteet ovat [ROM03.bin](bank/ROM03.bin), [kartta](bank/map03.json), [ohjelmat](Source/EuroPrograms.inc) ja [aaltotaulukko](engine/EuroWaves.inc). Aja projektin juuressa `python eurodance.py` (Python 3 ja NumPy) ja käännä soitin uudelleen, jos haluat muuttaa aaltoja. Generointi ei tarvitse verkkoyhteyttä eikä muuta aiempia pankkeja. Testaa erikseen `g++ -std=c++17 -O2 checkeuro.cpp -o eurotest && ./eurotest`.
 
 ## Windows x64
 
@@ -12,7 +42,7 @@ Pura Actions-paketti. Avaa Muistikuva.exe ja valitse Options-valikosta äänilai
 * TONE tai LCD:n rivi valitsee kerroksen. WAVE, ENV, FILTER, MOD ja MOTION ovat kerroskohtaisia. MASTER, EFFECTS ja SYSTEM ovat yhteisiä. Vedä nuppia ylös tai alas, käytä rullaa tai pidä Shift pohjassa hienosäätöön. Oikea painike palauttaa tavallisen nupin tehdasarvoon. Wave- ja Cross-valinnat avautuvat valikkona.
 * WAVE asettaa näytteen, äänenvoimakkuuden, transponoinnin, hienovireen sentteinä, panoroinnin, aloitusviiveen ja nuottialueen. ENV sisältää vahvistimen ADSR:n, vireverhon ja voimakkuusalueen. Ajat ovat millisekunteja. FILTER on resonoiva alipäästö omalla verhokäyrällä.
 * MOD sisältää kaksi LFO:ta sekä kerroksen modulaatioreitin. MASTER lisää toisen reitin kaikkiin kerroksiin. Lähteitä ovat LFO:t, modulaatiopyörä, kosketusvoima, sävelkorkeus ja suodinverho. Kohteita ovat vire, suodin, taso, panorointi ja vektorin X.
-* MOD-sivun Vector vaihtaa aallon nelikulmaiseen vektoritaulukkoon. Kahva liikuttaa kaikkia vektorikerroksia. MOTION-sivun XY time 0 antaa käsiohjauksen. Muut arvot kiertävät kahvan ympärillä. Kulmissa ovat huilu, viulu, torvi ja kuoro. Kahvan reittiä ei vielä voi nauhoittaa.
+* MOD-sivun Vector vaihtaa aallon nelikulmaiseen vektoritaulukkoon. Kahva liikuttaa kaikkia vektorikerroksia. MOTION-sivun XY time 0 antaa käsiohjauksen. Muut arvot kiertävät kahvan ympärillä. ROM 02:n kulmissa ovat huilu, viulu, torvi ja kuoro. ROM 03 käyttää pianoa, leadia, vaskisointia ja synteettistä A-vokaalia. Kahvan reittiä ei vielä voi nauhoittaa.
 * MOTION sisältää myös ristisilmukan (Cross), vaelluksen (Wander) ja osoitebitin vaihdon (Fault). Aaltovalinta, viive, kosketusalueet, Cross-kohde ja Vector-kytkin tulevat käyttöön seuraavasta nuotista.
 * MASTER säätää Lomitusta, Jälkikuvaa ja harmonista kaikua. 32 äänen kiintiöön lasketaan myös kaiun kolme lisäiskua, joten täydellä kaiulla mahtuu kahdeksan yhtäaikaista kosketusta. EFFECTS sisältää choruksen, ensemblen, symphonicin, stereoviiveen, hallin, kaikuportin ja lähtökvantisoinnin. SYSTEM säätää mm. stereoleveyttä ja kosketusherkkyyttä.
 

@@ -19,6 +19,18 @@ jobs:
           Copy-Item Muistikuva.png,README.md,SOURCES.md kit/
       - uses: actions/upload-artifact@v4
         with:
-          name: Muistikuva-0.3.0-Windows-x64
+          name: Muistikuva-0.4.0-Eurodance-Windows-x64
           path: kit/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Muistikuva-ROM03-Eurodance
+          path: |
+            bank/ROM03.bin
+            bank/map03.json
+            engine/EuroWaves.inc
+            Source/EuroPrograms.inc
+            eurodance.py
+            README.md
+            SOURCES.md
           if-no-files-found: error
