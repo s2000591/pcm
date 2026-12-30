@@ -51,3 +51,9 @@ ja näppäilyt vaihemodulaatiota. Rummut ja tehosteet käyttävät virepyyhkäis
 oskillaattoreita sekä siemenluvulla 1994 alustettua kohinaa. Ohjelmat ovat
 alkuperäisiä nelikerroksisia yhdistelmiä. Ei äänitteitä, kaupallisia ROMeja,
 ulkopuolisia näytteitä eikä kappaleiden osia.
+
+## ROM 04 · Kuoro
+
+Kaikki 128 aaltoa on tuotettu choir.py-ohjelmalla ilman ulkoisia äänitiedostoja, laulunäytteitä tai kaupallisten laitteiden ROM-sisältöä. Vokaalit perustuvat itse valittuihin viiden resonanssin yhdistelmiin. Osasävelten painotukset, vaihe-erot ja suodatettu kohina muodostavat soolot, laulajaryhmät ja digitaaliset sävyt. Satunnaislukujen siemen on 411990.
+
+Silmukat syntyvät suoraan jaksollisesta spektristä. Kukin sisältää kokonaisen määrän perusäänen jaksoja. Hiljaiseen kohtaan sijoitettua saumaa edeltää 120 näytteen mittainen erillinen aluke. ROM käyttää 519528 tavua 524288 tavusta. Näytemuoto on 22050 Hz, mono, etumerkillinen 12-bittinen PCM, kaksi näytettä kolmessa tavussa.

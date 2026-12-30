@@ -67,7 +67,8 @@ struct Synth {
  double sr=48000,bend[16]{},wheel[16]{};
  bool pedal[16]{};
  int64_t serial=0;
- explicit Synth(const Rom& r):rom(r),vectors(r,r.table==euroWaves?std::array<int,4>{1,48,32,73}:std::array<int,4>{flute,vln,horn,voice}){}
+ explicit Synth(const Rom& r):rom(r),vectors(r,r.table==choirWaves?std::array<int,4>{16,17,19,18}:
+    r.table==euroWaves?std::array<int,4>{1,48,32,73}:std::array<int,4>{flute,vln,horn,voice}){}
  void clearTails(){
     std::fill(fx.buf.begin(),fx.buf.end(),Stereo{});
     for(auto& line:fx.tank)std::fill(line.begin(),line.end(),0.);
@@ -109,6 +110,15 @@ struct Synth {
  }
  void mod(Note& n,Tone& v,const float* a,double t,int i){
     double vib=std::sin(t*tau*.01*a[24]),lfo=std::sin(t*tau*.01*a[26]);
+    if(rom.table==choirWaves){
+        // Desynchronise the singers in a held chord. The depth controls
+        // still turn these motions completely off at zero.
+        double phase=n.key*.73+i*1.83;
+        double breath=std::sin(t*tau*(.113+.017*i+.002*(n.key%7))+phase);
+        double drift=std::sin(t*tau*(.071+.009*i)+phase*1.7);
+        vib=(.72*vib*(.8+.2*breath)+.28*drift)*(1-std::exp(-t*5));
+        lfo=.57*lfo+.43*breath;
+    }
     double source[]={vib,lfo,wheel[n.channel],n.vel,(n.key-60.)/60.,v.fe};
     double dest[5]{};
     for(auto ptr:{a+28,static_cast<const float*>(p.data()+164)})dest[int(ptr[1])]+=source[int(ptr[0])]*ptr[2]*.01;

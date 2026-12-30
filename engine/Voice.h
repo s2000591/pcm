@@ -11,6 +11,7 @@ constexpr double rate=48000, tau=6.283185307179586;
 struct Wave { int offset,n,loop; double hz; };
 #include "Waves.inc"
 #include "EuroWaves.inc"
+#include "ChoirWaves.inc"
 struct Rom {
     std::array<unsigned char,524288> data{};
     const Wave* const table;

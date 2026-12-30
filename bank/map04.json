@@ -1,0 +1,1158 @@
+{
+  "rate": 22050,
+  "usedBytes": 519528,
+  "waves": {
+    "Basso A": {
+      "offset": 0,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Basso E": {
+      "offset": 4080,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Basso I": {
+      "offset": 8160,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Basso O": {
+      "offset": 12240,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Basso U": {
+      "offset": 16320,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Basso Ä": {
+      "offset": 20400,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Basso Ö": {
+      "offset": 24480,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Basso Y": {
+      "offset": 28560,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Tenori A": {
+      "offset": 32640,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Tenori E": {
+      "offset": 36645,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Tenori I": {
+      "offset": 40650,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Tenori O": {
+      "offset": 44655,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Tenori U": {
+      "offset": 48660,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Tenori Ä": {
+      "offset": 52665,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Tenori Ö": {
+      "offset": 56670,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Tenori Y": {
+      "offset": 60675,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Altto A": {
+      "offset": 64680,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Altto E": {
+      "offset": 68760,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Altto I": {
+      "offset": 72840,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Altto O": {
+      "offset": 76920,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Altto U": {
+      "offset": 81000,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Altto Ä": {
+      "offset": 85080,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Altto Ö": {
+      "offset": 89160,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Altto Y": {
+      "offset": 93240,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sopraano A": {
+      "offset": 97320,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sopraano E": {
+      "offset": 101385,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sopraano I": {
+      "offset": 105450,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sopraano O": {
+      "offset": 109515,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sopraano U": {
+      "offset": 113580,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sopraano Ä": {
+      "offset": 117645,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sopraano Ö": {
+      "offset": 121710,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sopraano Y": {
+      "offset": 125775,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Sametti A": {
+      "offset": 129840,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sametti E": {
+      "offset": 133920,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sametti I": {
+      "offset": 138000,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sametti O": {
+      "offset": 142080,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sametti U": {
+      "offset": 146160,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sametti Ä": {
+      "offset": 150240,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sametti Ö": {
+      "offset": 154320,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Sametti Y": {
+      "offset": 158400,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Huntu A": {
+      "offset": 162480,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Huntu E": {
+      "offset": 166485,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Huntu I": {
+      "offset": 170490,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Huntu O": {
+      "offset": 174495,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Huntu U": {
+      "offset": 178500,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Huntu Ä": {
+      "offset": 182505,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Huntu Ö": {
+      "offset": 186510,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Huntu Y": {
+      "offset": 190515,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Lumi A": {
+      "offset": 194520,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Lumi E": {
+      "offset": 198600,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Lumi I": {
+      "offset": 202680,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Lumi O": {
+      "offset": 206760,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Lumi U": {
+      "offset": 210840,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Lumi Ä": {
+      "offset": 214920,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Lumi Ö": {
+      "offset": 219000,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Lumi Y": {
+      "offset": 223080,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Usva A": {
+      "offset": 227160,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Usva E": {
+      "offset": 231225,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Usva I": {
+      "offset": 235290,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Usva O": {
+      "offset": 239355,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Usva U": {
+      "offset": 243420,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Usva Ä": {
+      "offset": 247485,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Usva Ö": {
+      "offset": 251550,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Usva Y": {
+      "offset": 255615,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Holvi A": {
+      "offset": 259680,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Holvi E": {
+      "offset": 263760,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Holvi I": {
+      "offset": 267840,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Holvi O": {
+      "offset": 271920,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Holvi U": {
+      "offset": 276000,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Holvi Ä": {
+      "offset": 280080,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Holvi Ö": {
+      "offset": 284160,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Holvi Y": {
+      "offset": 288240,
+      "samples": 2720,
+      "root": 45,
+      "tune": -4,
+      "hz": 110.25,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Parvi A": {
+      "offset": 292320,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Parvi E": {
+      "offset": 296325,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Parvi I": {
+      "offset": 300330,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Parvi O": {
+      "offset": 304335,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Parvi U": {
+      "offset": 308340,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Parvi Ä": {
+      "offset": 312345,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Parvi Ö": {
+      "offset": 316350,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Parvi Y": {
+      "offset": 320355,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Laiva A": {
+      "offset": 324360,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Laiva E": {
+      "offset": 328440,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Laiva I": {
+      "offset": 332520,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Laiva O": {
+      "offset": 336600,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Laiva U": {
+      "offset": 340680,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Laiva Ä": {
+      "offset": 344760,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Laiva Ö": {
+      "offset": 348840,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Laiva Y": {
+      "offset": 352920,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Torni A": {
+      "offset": 357000,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Torni E": {
+      "offset": 361065,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Torni I": {
+      "offset": 365130,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Torni O": {
+      "offset": 369195,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Torni U": {
+      "offset": 373260,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Torni Ä": {
+      "offset": 377325,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Torni Ö": {
+      "offset": 381390,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Torni Y": {
+      "offset": 385455,
+      "samples": 2710,
+      "root": 63,
+      "tune": -21,
+      "hz": 315.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2710
+    },
+    "Nauha A": {
+      "offset": 389520,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Nauha E": {
+      "offset": 393525,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Nauha I": {
+      "offset": 397530,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Nauha O": {
+      "offset": 401535,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Nauha U": {
+      "offset": 405540,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Nauha Ä": {
+      "offset": 409545,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Nauha Ö": {
+      "offset": 413550,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Nauha Y": {
+      "offset": 417555,
+      "samples": 2670,
+      "root": 50,
+      "tune": -2,
+      "hz": 147.0,
+      "loopStart": 120,
+      "loopEndExclusive": 2670
+    },
+    "Prisma A": {
+      "offset": 421560,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Prisma E": {
+      "offset": 425640,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Prisma I": {
+      "offset": 429720,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Prisma O": {
+      "offset": 433800,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Prisma U": {
+      "offset": 437880,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Prisma Ä": {
+      "offset": 441960,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Prisma Ö": {
+      "offset": 446040,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Prisma Y": {
+      "offset": 450120,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Tahti A": {
+      "offset": 454200,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Tahti E": {
+      "offset": 458286,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Tahti I": {
+      "offset": 462372,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Tahti O": {
+      "offset": 466458,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Tahti U": {
+      "offset": 470544,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Tahti Ä": {
+      "offset": 474630,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Tahti Ö": {
+      "offset": 478716,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Tahti Y": {
+      "offset": 482802,
+      "samples": 2724,
+      "root": 60,
+      "tune": -6,
+      "hz": 262.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2724
+    },
+    "Henkays A": {
+      "offset": 486888,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Henkays E": {
+      "offset": 490968,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Henkays I": {
+      "offset": 495048,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Henkays O": {
+      "offset": 499128,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Henkays U": {
+      "offset": 503208,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Henkays Ä": {
+      "offset": 507288,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Henkays Ö": {
+      "offset": 511368,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    },
+    "Henkays Y": {
+      "offset": 515448,
+      "samples": 2720,
+      "root": 57,
+      "tune": -4,
+      "hz": 220.5,
+      "loopStart": 120,
+      "loopEndExclusive": 2720
+    }
+  }
+}

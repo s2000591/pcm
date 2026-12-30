@@ -29,7 +29,9 @@ constexpr Recipe presets[]={
  {"Katkos",{112,9,3,6}},{"Teleksi",{116,41,27,64}},{"Vesitorni",{127,120,88,8}},{"Ruoste",{30,16,93,12}},{"Ratas",{25,113,28,62}},{"Linnusto",{122,24,101,0}},{"Muistivirhe",{9,45,7,119}},{"Avaruusradio",{102,37,77,1}}
 };
 #include "EuroPrograms.inc"
+#include "ChoirPrograms.inc"
 inline State program(int id){
+ if(id>=128)return choirProgram(id-128);
  if(id>=64)return euroProgram(id-64);
  State s{};for(int i=0;i<count;i++)s[i]=def(i).init;
  int b=id/8,j=id%8;

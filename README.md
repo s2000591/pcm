@@ -1,10 +1,43 @@
-# Muistikuva 0.4.0 · MK-128
+# Muistikuva 0.5.0 · MK-128
 
-Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3, 128 ohjelmaa ja 256 aaltoa. Mukana on kaksi 512 KiB ROM-pankkia. [Äänilähteet](SOURCES.md)
+Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3, 192 ohjelmaa ja 384 aaltoa. Mukana on kolme 512 KiB ROM-pankkia. [Äänilähteet](SOURCES.md)
+
+## ROM 04 · Kuoro
+
+Käynnistä Muistikuva 0.5.0 ja paina näytön alta **ROM 04 KUORO**. Valitse BANK SELECT A–H ja PROGRAM 01–08. Vapauta soivat nuotit ja tallenna omat säädöt ennen pankin vaihtoa. Kokeile aluksi MIDI-nuotteja 45, 52, 60 ja 67 yhtä aikaa ja pidä niitä vähintään 12 sekuntia. Modulaatiopyörä avaa suodinta.
+
+| Ryhmä | Kokeile | Mitä kuuluu |
+|---|---|---|
+| A · Soolo | A01 Lähellä A, A05 Tuuli U | Yksi laulaja nuottia kohti. Rekisteri vaihtuu MIDI-nuoteilla 49, 56 ja 63. |
+| B · Pehmeä | B02 Kaukaa, B07 Untuva | Kaksi kevyesti eri vireistä laulajaryhmää. Rekisteri vaihtuu nuotilla 57. |
+| C · Suurkuoro | C01 Kiviholvi, C07 Sata ääntä | Neljä kerrosta saapuu hieman eri aikaan. Bassot laulavat oktaavia alempaa. |
+| D · Liuku | D01 A kohti U, D05 I kohti A | Kerrokset vaihtavat vokaalia eri tahtiin noin 3–5 sekunnissa. Uusi nuotti aloittaa liu'un alusta. |
+| E · Vektori | E01 Vokaalikehä, E08 Käsiohjaus | A, E, I ja O kiertävät hitaasti U-äänipohjan yllä. E08:ssa liikutat kahvaa itse. |
+| F · Nauha 80 | F02 Kasettitaivas, F06 Hidas kela | Tumma 12-bittinen kuorosointi, chorus ja hitaasti huojuva vire. |
+| G · Kide 90 | G01 Kideportti, G05 Lasitornit | Kirkas alku, ylempi oktaavi ja hitaasti vaihtuva pohja. |
+| H · Avaruus | H05 Avaruusasema, H08 Auringonkehä | Hidas vokaaliliuku, vektoribasso, hengitys ja pitkä jälkisointi. |
+
+ROM 04:n kaikki 128 aaltoa ovat omaa synteesiä. Jokaisessa 16 ääniperheessä on kahdeksan vokaalia järjestyksessä A, E, I, O, U, Ä, Ö, Y. Pitkän äänen eloa voi säätää MOD-sivun Vibrato- ja Tremolo-säätimillä sekä MOTION-sivun Wander-säätimellä. ROM 04:n Vibrato ja Tremolo lisäävät nuottikohtaista huojuntaa. Nollassa se poistuu.
+
+Ohjelmaindeksit ovat 128–191. Käytä paneelin ROM-valitsinta, sillä tavallinen MIDI Program Change on rajattu 128 numeroon. Ohjelmat ja ROM on käännetty sekä standaloneen että VST3:een. Erillinen ROM-paketti on tarkoitettu kehitykseen. Aikaisemmat versiot eivät lataa sitä suoraan.
+
+### Kuoropankin lähteet ja testaus
+
+[ROM04.bin](bank/ROM04.bin) · [Aaltokartta](bank/map04.json) · [Aaltotaulukko](engine/ChoirWaves.inc) · [Ohjelmat](Source/ChoirPrograms.inc)
+
+Aja repossa seuraavat komennot, jos haluat rakentaa pankin uudelleen. Generaattori tarvitsee Python 3:n ja NumPyn. Se kirjoittaa vain ROM 04:n aineiston. Valmiin soittimen käyttö ei vaadi Pythonia.
+
+```sh
+python choir.py
+g++ -std=c++17 -O3 checkchoir.cpp -o choirtest
+./choirtest
+```
+
+Testi tarkistaa silmukoiden rajat ja virityksen sekä kaikki ohjelmat kolmella näytetaajuudella. Lisäksi jokaisesta ryhmästä testataan yksi pitkä nelisointu, pedaali ja äänen sammuminen.
 
 ## ROM 03 · Eurodance
 
-Avaa Muistikuva 0.4.0 ja paina näytön alta **ROM 03 EURODANCE**. Ensimmäinen ohjelma on A01 Yövuoro 94. Valitse sitten BANK SELECT A–H ja PROGRAM 01–08. **ROM 02 FACTORY** palauttaa vanhan G01 Iltavuoron. Pankkia vaihtaessasi vapauta koskettimet ensin. Vaihto katkaisee soivat nuotit ja kaiun sekä lataa uuden ohjelman säädöt. Tallenna omat säädöt ennen vaihtoa.
+Avaa Muistikuva 0.4.0 tai uudempi ja paina näytön alta **ROM 03 EURODANCE**. Ensimmäinen ohjelma on A01 Yövuoro 94. Valitse sitten BANK SELECT A–H ja PROGRAM 01–08. **ROM 02 FACTORY** palauttaa vanhan G01 Iltavuoron. Pankkia vaihtaessasi vapauta koskettimet ensin. Vaihto katkaisee soivat nuotit ja kaiun sekä lataa uuden ohjelman säädöt. Tallenna omat säädöt ennen vaihtoa.
 
 | Pankki | Soundit | Kokeile |
 |---|---|---|
@@ -28,7 +61,7 @@ Avaa Muistikuva 0.4.0 ja paina näytön alta **ROM 03 EURODANCE**. Ensimmäinen 
 | H07 Tomit | Matala | Keski | Korkea | Lyömäsoitin |
 | H08 Kone | Lyömäsoitin 1 | Lyömäsoitin 2 | Nousu | Pudotus |
 
-ROM 02:n ohjelmaindeksit 0–63, parametrien tunnukset ja arvoalueet säilyvät. Uudet ohjelmat ovat indekseissä 64–127. Uusien ohjelmien palautus vaatii tämän version. Binaari sisältää molemmat pankit. Irrallista ROM-tiedostoa ei avata 0.3.0-versiossa.
+ROM 02:n ohjelmaindeksit 0–63, parametrien tunnukset ja arvoalueet säilyvät. Eurodance-ohjelmat ovat indekseissä 64–127. Niiden palautus vaatii vähintään version 0.4.0. Irrallista ROM-tiedostoa ei avata 0.3.0-versiossa.
 
 Pankin lähteet ovat [ROM03.bin](bank/ROM03.bin), [kartta](bank/map03.json), [ohjelmat](Source/EuroPrograms.inc) ja [aaltotaulukko](engine/EuroWaves.inc). Aja projektin juuressa `python eurodance.py` (Python 3 ja NumPy) ja käännä soitin uudelleen, jos haluat muuttaa aaltoja. Generointi ei tarvitse verkkoyhteyttä eikä muuta aiempia pankkeja. Testaa erikseen `g++ -std=c++17 -O2 checkeuro.cpp -o eurotest && ./eurotest`.
 
@@ -42,7 +75,7 @@ Pura Actions-paketti. Avaa Muistikuva.exe ja valitse Options-valikosta äänilai
 * TONE tai LCD:n rivi valitsee kerroksen. WAVE, ENV, FILTER, MOD ja MOTION ovat kerroskohtaisia. MASTER, EFFECTS ja SYSTEM ovat yhteisiä. Vedä nuppia ylös tai alas, käytä rullaa tai pidä Shift pohjassa hienosäätöön. Oikea painike palauttaa tavallisen nupin tehdasarvoon. Wave- ja Cross-valinnat avautuvat valikkona.
 * WAVE asettaa näytteen, äänenvoimakkuuden, transponoinnin, hienovireen sentteinä, panoroinnin, aloitusviiveen ja nuottialueen. ENV sisältää vahvistimen ADSR:n, vireverhon ja voimakkuusalueen. Ajat ovat millisekunteja. FILTER on resonoiva alipäästö omalla verhokäyrällä.
 * MOD sisältää kaksi LFO:ta sekä kerroksen modulaatioreitin. MASTER lisää toisen reitin kaikkiin kerroksiin. Lähteitä ovat LFO:t, modulaatiopyörä, kosketusvoima, sävelkorkeus ja suodinverho. Kohteita ovat vire, suodin, taso, panorointi ja vektorin X.
-* MOD-sivun Vector vaihtaa aallon nelikulmaiseen vektoritaulukkoon. Kahva liikuttaa kaikkia vektorikerroksia. MOTION-sivun XY time 0 antaa käsiohjauksen. Muut arvot kiertävät kahvan ympärillä. ROM 02:n kulmissa ovat huilu, viulu, torvi ja kuoro. ROM 03 käyttää pianoa, leadia, vaskisointia ja synteettistä A-vokaalia. Kahvan reittiä ei vielä voi nauhoittaa.
+* MOD-sivun Vector vaihtaa aallon nelikulmaiseen vektoritaulukkoon. Kahva liikuttaa kaikkia vektorikerroksia. MOTION-sivun XY time 0 antaa käsiohjauksen. Muut arvot kiertävät kahvan ympärillä. ROM 02:n kulmissa ovat huilu, viulu, torvi ja kuoro. ROM 03 käyttää pianoa, leadia, vaskisointia ja synteettistä A-vokaalia. ROM 04:n kulmissa ovat ylhäällä A ja E sekä alhaalla O ja I. Kahvan reittiä ei vielä voi nauhoittaa.
 * MOTION sisältää myös ristisilmukan (Cross), vaelluksen (Wander) ja osoitebitin vaihdon (Fault). Aaltovalinta, viive, kosketusalueet, Cross-kohde ja Vector-kytkin tulevat käyttöön seuraavasta nuotista.
 * MASTER säätää Lomitusta, Jälkikuvaa ja harmonista kaikua. 32 äänen kiintiöön lasketaan myös kaiun kolme lisäiskua, joten täydellä kaiulla mahtuu kahdeksan yhtäaikaista kosketusta. EFFECTS sisältää choruksen, ensemblen, symphonicin, stereoviiveen, hallin, kaikuportin ja lähtökvantisoinnin. SYSTEM säätää mm. stereoleveyttä ja kosketusherkkyyttä.
 
