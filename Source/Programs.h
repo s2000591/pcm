@@ -30,7 +30,9 @@ constexpr Recipe presets[]={
 };
 #include "EuroPrograms.inc"
 #include "ChoirPrograms.inc"
+#include "ExpansionPrograms.inc"
 inline State program(int id){
+ if(id>=192)return expansionProgram((id-192)/64,id%64);
  if(id>=128)return choirProgram(id-128);
  if(id>=64)return euroProgram(id-64);
  State s{};for(int i=0;i<count;i++)s[i]=def(i).init;
@@ -57,5 +59,35 @@ inline State program(int id){
  s[168]=b==5?0:18;s[169]=b==1?45:0;s[170]=b==3||b==6?42:0;
  s[171]=b==4?19:0;s[173]=b==5?4:b==3||b==6?32:17;s[174]=b==7?53:0;
  return s;
+}
+}
+
+namespace mk {
+struct Card {
+ const char* label;
+ const Wave* table;
+ const char* const* names;
+ const char* const* groups;
+ std::array<int,4> corners;
+ const char* tags[4];
+};
+inline constexpr Card cards[]={
+ {"02 FACTORY",waves,names,bankNames,{flute,vln,horn,voice},{"FL","VN","HN","VO"}},
+ {"03 EURO",euroWaves,euroNames,euroBanks,{1,48,32,73},{"PN","LD","BR","AH"}},
+ {"04 KUORO",choirWaves,choirNames,choirBanks,{16,17,19,18},{"A","E","O","I"}},
+ {"05 DREAMS",dreamWaves,dreamNames,expansionBanks[0],{4,19,52,68},{"BL","KY","AH","BR"}},
+ {"10 WORLD",worldWaves,worldNames,expansionBanks[1],{5,21,53,85},{"LU","SU","TU","LA"}},
+ {"14 BROKEN",brokenWaves,brokenNames,expansionBanks[2],{2,19,58,125},{"PN","ST","SG","LS"}}
+};
+inline constexpr int programCount=64*int(std::size(cards));
+inline const Card& cardFor(const Wave* table){
+ for(auto& c:cards)if(c.table==table)return c;
+ return cards[0];
+}
+inline const char* programName(int id){
+ if(id<64)return presets[id].name;
+ if(id<128)return euroPresets[id-64].name;
+ if(id<192)return choirPrograms[id-128];
+ return expansionNames[(id-192)/64][id%64];
 }
 }

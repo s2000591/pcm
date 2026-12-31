@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(Muistikuva VERSION 0.5.0 LANGUAGES C CXX)
+project(Muistikuva VERSION 0.6.0 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 if(MSVC)
  add_compile_options(/bigobj /utf-8)
@@ -7,7 +7,7 @@ endif()
 include(FetchContent)
 FetchContent_Declare(JUCE GIT_REPOSITORY https://github.com/juce-framework/JUCE.git GIT_TAG 8.0.17-security GIT_SHALLOW TRUE)
 FetchContent_MakeAvailable(JUCE)
-juce_add_binary_data(ROM SOURCES bank/ROM02.bin bank/ROM03.bin bank/ROM04.bin)
+juce_add_binary_data(ROM SOURCES bank/ROM02.bin bank/ROM03.bin bank/ROM04.bin bank/ROM05.bin bank/ROM10.bin bank/ROM14.bin)
 set_target_properties(ROM PROPERTIES POSITION_INDEPENDENT_CODE ON)
 juce_add_plugin(Muistikuva COMPANY_NAME "Attic Workshop" BUNDLE_ID fi.atticworkshop.muistikuva
  PLUGIN_MANUFACTURER_CODE Atwk PLUGIN_CODE Mkv3 FORMATS VST3 Standalone
@@ -30,3 +30,6 @@ add_executable(eurotest checkeuro.cpp)
 add_test(NAME Eurodance COMMAND eurotest WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")
 add_executable(choirtest checkchoir.cpp)
 add_test(NAME Choir COMMAND choirtest WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")
+
+add_executable(cardtest checkcards.cpp)
+add_test(NAME Expansions COMMAND cardtest WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")

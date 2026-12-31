@@ -16,10 +16,11 @@ jobs:
           New-Item -ItemType Directory -Path kit
           Copy-Item build/Muistikuva_artefacts/Release/Standalone/Muistikuva.exe kit/
           Copy-Item -Recurse build/Muistikuva_artefacts/Release/VST3/Muistikuva.vst3 kit/
+          Copy-Item -Recurse docs kit/
           Copy-Item Muistikuva.png,README.md,SOURCES.md kit/
       - uses: actions/upload-artifact@v4
         with:
-          name: Muistikuva-0.5.0-Kuoro-Windows-x64
+          name: Muistikuva-0.6.0-Windows-x64
           path: kit/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
@@ -43,6 +44,25 @@ jobs:
             engine/ChoirWaves.inc
             Source/ChoirPrograms.inc
             choir.py
+            README.md
+            SOURCES.md
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Muistikuva-ROM05-10-14
+          path: |
+            bank/ROM05.bin
+            bank/ROM10.bin
+            bank/ROM14.bin
+            bank/map05.json
+            bank/map10.json
+            bank/map14.json
+            engine/DreamWaves.inc
+            engine/WorldWaves.inc
+            engine/BrokenWaves.inc
+            Source/ExpansionPrograms.inc
+            expansions.py
+            docs/
             README.md
             SOURCES.md
           if-no-files-found: error

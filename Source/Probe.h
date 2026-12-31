@@ -15,8 +15,8 @@ int probe(){
  }
  if(!(peak>.0001f&&peak<1))return 4;
  // Exercise the real JUCE binary resources and a round trip across ROMs.
- if(proc->getNumPrograms()!=192)return 6;
- for(int program:{64,72,80,88,96,104,112,120,127,128,136,144,152,160,168,176,184,191,48,64,128}){
+ if(proc->getNumPrograms()!=384)return 6;
+ for(int program:{64,72,80,88,96,104,112,120,127,128,136,144,152,160,168,176,184,191,192,200,208,216,224,232,240,248,255,256,264,272,280,288,296,304,312,319,320,328,336,344,352,360,368,376,383,48,64,128}){
     proc->setCurrentProgram(program);
     proc->put(168,31);
     MemoryBlock saved;proc->getStateInformation(saved);
@@ -31,9 +31,9 @@ int probe(){
         if(!k&&data.getMagnitude(0,50)!=0)return 8;
         peak=std::max(peak,data.getMagnitude(0,512));
     }
-    if(!(peak>.0001f&&peak<1)||proc->active!=(program>=128?&proc->singers:program>=64?&proc->dance:&proc->factory))return 9;
+    if(!(peak>.0001f&&peak<1)||proc->active!=proc->engines[program/64])return 9;
  }
- proc->setCurrentProgram(128);proc->keys.reset();proc->level=0;
+ proc->setCurrentProgram(192);proc->keys.reset();proc->level=0;
  std::unique_ptr<AudioProcessorEditor> ui(proc->createEditor());
  auto img=ui->createComponentSnapshot(ui->getLocalBounds(),true,1.25f);
  File file=File::getCurrentWorkingDirectory().getChildFile("Muistikuva.png");

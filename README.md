@@ -1,10 +1,56 @@
-# Muistikuva 0.5.0 · MK-128
+# Muistikuva 0.6.0 · MK-128
 
-Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3, 192 ohjelmaa ja 384 aaltoa. Mukana on kolme 512 KiB ROM-pankkia. [Äänilähteet](SOURCES.md)
+Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3 sisältävät kuusi 512 KiB:n ROM-korttia, 768 aaltoa ja 384 ohjelmaa. [Äänilähteet](SOURCES.md) · [Kymmenen seuraavaa ROM-ideaa](docs/ROM-ideat.md)
+
+Valitse näytön alta **ROM SELECT**, sitten **BANK SELECT** A–H ja ohjelma 01–08. Kortin vaihto katkaisee soivat nuotit ja kaiut. Tallenna muokkaukset DAW-projektiin ennen vaihtoa. Kortin numero on pysyvä tunniste. Ohjelmat ovat peräkkäin alla olevassa järjestyksessä.
+
+| Painike | Kortti | Ohjelmaindeksit | Aloita tästä |
+|---|---|---|---|
+| 02 FACTORY | Factory | 0–63 | G01 |
+| 03 EURO | Eurodance | 64–127 | A01 Yövuoro 94 |
+| 04 KUORO | Kuoro | 128–191 | E01 Vokaalikehä |
+| 05 DREAMS | Digital Dreams | 192–255 | A01 Kellahdus |
+| 10 WORLD | World Fiction | 256–319 | F01 Jäähile |
+| 14 BROKEN | Broken Memory | 320–383 | A01 Väärä luuppi |
+
+## ROM 05 · Digital Dreams
+
+Jokaisen ohjelman alussa helähtää pieni kello. Soita sama nuotti hiljaa ja kovaa. TONE 1 → WAVE → Level säätää kellon voimakkuutta. MASTER → Imprint antaa alukkeen värittää muita kerroksia ensimmäisten 90 millisekunnin perusteella. Aseta molemmat nollaan kuullaksesi pelkän rungon. Kokeile G01:ssä vektorikahvaa.
+
+## ROM 10 · World Fiction
+
+Kahdeksan keksittyä soitinta. Kukin yhdistää kaksi kahdeksan aallon perhettä. TONE 1 tuottaa iskun tai puhalluksen, 2 päääänen, 3 kopan ja 4 mukana soivan kielen tai pillin. Vertaa C01:n kiveä ja F01:n lasia samalla kosketusvoimalla. Kokeile H07:n nopeaa siipivärinää.
+
+## ROM 14 · Broken Memory
+
+Pidä A01:tä tai F01:tä pohjassa ainakin kuusi sekuntia. TONE 1 ankkuroi vireen. TONE 2 liukuu rikottuun aaltoon, TONE 3 lukee myös vaihtuvalla osoitebitillä ja TONE 4 saapuu myöhässä. B-ryhmässä vire erkanee. C-ryhmän osoitevirhe voimistuu ylöspäin soitettaessa. MOTION → Fault määrää ylärekisterin osuuden, MIDI 36:ssa käytetään neljäsosaa ja MIDI 84:stä alkaen koko arvoa. Fault nollaa vain reaaliaikaisen osan. Aaltoihin tallennetut virheet kuuluvat edelleen. Vertaa puhtaaseen ääneen soittamalla pelkkää TONE 1:tä.
+
+| Ryhmä | 05 Digital Dreams | 10 World Fiction | 14 Broken Memory |
+|---|---|---|---|
+| A | Glass Keys | Luuharppu | Piano ja lyhyt väärä silmukka |
+| B | Digital Bells | Suopilli | Vireestä karkaavat jouset |
+| C | Fantasia | Kivisitra | Osoitebitin vaihto |
+| D | Atmosphere | Tuuliviulu | Etumerkkivirhe |
+| E | Digital Brass | Varjourut | Porrastettu näytteenluku |
+| F | Plucked | Lasikantele | Viivästetty haamuääni |
+| G | Motion | Kuparikurki | Aaltomuodon taitto |
+| H | Soundtracks | Hyönteislyyra | Katkeileva muistialue |
+
+### Korttien 05, 10 ja 14 rakentaminen
+
+Valmiit ROMit ovat mukana soittimessa. Windowsin erillinen ROM-paketti on kehittäjille. [Generaattori](expansions.py) tuottaa vain näiden kolmen kortin binäärit, JSON-kartat ja C++-aaltotaulukot. [Ohjelmat](Source/ExpansionPrograms.inc) määrittävät kerrokset ja soittoasetukset. Aja projektin juuressa Python 3:lla ja NumPyllä, jos haluat rakentaa pankit uudestaan.
+
+```sh
+python3 expansions.py
+g++ -std=c++17 -O2 checkcards.cpp -o cardtest
+./cardtest
+```
+
+Testi käy läpi 384 aallon rajat, virityksen ja silmukkasaumat sekä 192 ohjelman säädöt ja äänentuoton taajuuksilla 44,1, 48 ja 96 kHz. Lisäksi se soittaa pitkän testisoinnun jokaisesta ryhmästä. Windowsin paneelitesti vaihtaa kortteja, tallentaa ja palauttaa tilan sekä renderöi kuvakaappauksen.
 
 ## ROM 04 · Kuoro
 
-Käynnistä Muistikuva 0.5.0 ja paina näytön alta **ROM 04 KUORO**. Valitse BANK SELECT A–H ja PROGRAM 01–08. Vapauta soivat nuotit ja tallenna omat säädöt ennen pankin vaihtoa. Kokeile aluksi MIDI-nuotteja 45, 52, 60 ja 67 yhtä aikaa ja pidä niitä vähintään 12 sekuntia. Modulaatiopyörä avaa suodinta.
+Käynnistä Muistikuva 0.6.0 ja paina näytön alta **04 KUORO**. Valitse BANK SELECT A–H ja PROGRAM 01–08. Vapauta soivat nuotit ja tallenna omat säädöt ennen pankin vaihtoa. Kokeile aluksi MIDI-nuotteja 45, 52, 60 ja 67 yhtä aikaa ja pidä niitä vähintään 12 sekuntia. Modulaatiopyörä avaa suodinta.
 
 | Ryhmä | Kokeile | Mitä kuuluu |
 |---|---|---|
@@ -37,7 +83,7 @@ Testi tarkistaa silmukoiden rajat ja virityksen sekä kaikki ohjelmat kolmella n
 
 ## ROM 03 · Eurodance
 
-Avaa Muistikuva 0.4.0 tai uudempi ja paina näytön alta **ROM 03 EURODANCE**. Ensimmäinen ohjelma on A01 Yövuoro 94. Valitse sitten BANK SELECT A–H ja PROGRAM 01–08. **ROM 02 FACTORY** palauttaa vanhan G01 Iltavuoron. Pankkia vaihtaessasi vapauta koskettimet ensin. Vaihto katkaisee soivat nuotit ja kaiun sekä lataa uuden ohjelman säädöt. Tallenna omat säädöt ennen vaihtoa.
+Avaa Muistikuva 0.4.0 tai uudempi ja paina näytön alta **03 EURO**. Ensimmäinen ohjelma on A01 Yövuoro 94. Valitse sitten BANK SELECT A–H ja PROGRAM 01–08. **ROM 02 FACTORY** palauttaa vanhan G01 Iltavuoron. Pankkia vaihtaessasi vapauta koskettimet ensin. Vaihto katkaisee soivat nuotit ja kaiun sekä lataa uuden ohjelman säädöt. Tallenna omat säädöt ennen vaihtoa.
 
 | Pankki | Soundit | Kokeile |
 |---|---|---|

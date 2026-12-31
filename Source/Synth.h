@@ -67,8 +67,7 @@ struct Synth {
  double sr=48000,bend[16]{},wheel[16]{};
  bool pedal[16]{};
  int64_t serial=0;
- explicit Synth(const Rom& r):rom(r),vectors(r,r.table==choirWaves?std::array<int,4>{16,17,19,18}:
-    r.table==euroWaves?std::array<int,4>{1,48,32,73}:std::array<int,4>{flute,vln,horn,voice}){}
+ explicit Synth(const Rom& r):rom(r),vectors(r,cardFor(r.table).corners){}
  void clearTails(){
     std::fill(fx.buf.begin(),fx.buf.end(),Stereo{});
     for(auto& line:fx.tank)std::fill(line.begin(),line.end(),0.);
@@ -129,6 +128,8 @@ struct Synth {
     auto& m=v.m;
     if(m.target>=0)v.r.step=22050*v.r.cycles/rom.table[m.target].hz;
     m.wander=.01*a[34];m.hz=.01*a[35];m.fault=a[36]*.01;
+    // Fault is the upper-register setting. Keep bass notes more stable.
+    if(rom.table==brokenWaves)m.fault*=limit(.25+(n.key-36)/64.,.25,1.);
     auto w=rom.table[v.w];
     if(m.wander>0&&w.loop>=0){
         const double a=tau*m.hz,span=(w.n-w.loop)*w.hz/22050*.375*m.wander;

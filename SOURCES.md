@@ -57,3 +57,13 @@ ulkopuolisia näytteitä eikä kappaleiden osia.
 Kaikki 128 aaltoa on tuotettu choir.py-ohjelmalla ilman ulkoisia äänitiedostoja, laulunäytteitä tai kaupallisten laitteiden ROM-sisältöä. Vokaalit perustuvat itse valittuihin viiden resonanssin yhdistelmiin. Osasävelten painotukset, vaihe-erot ja suodatettu kohina muodostavat soolot, laulajaryhmät ja digitaaliset sävyt. Satunnaislukujen siemen on 411990.
 
 Silmukat syntyvät suoraan jaksollisesta spektristä. Kukin sisältää kokonaisen määrän perusäänen jaksoja. Hiljaiseen kohtaan sijoitettua saumaa edeltää 120 näytteen mittainen erillinen aluke. ROM käyttää 519528 tavua 524288 tavusta. Näytemuoto on 22050 Hz, mono, etumerkillinen 12-bittinen PCM, kaksi näytettä kolmessa tavussa.
+
+## ROM 05 Digital Dreams, 10 World Fiction ja 14 Broken Memory
+
+Kaikki 384 aaltoa luodaan paikallisesti [expansions.py](expansions.py)-ohjelmalla. Aineisto on omaa synteesiä. Ohjelma ei lataa ulkopuolisia äänitteitä tai laitteiden ROM-sisältöä.
+
+* Digital Dreams yhdistää harmonisia ja epäharmonisia sivukaistoja, kilahduksia ja kohinaa.
+* World Fiction käyttää keksittyjä resonanssisuhteita sekä lyönti- ja puhallusherätteitä.
+* Broken Memory muokkaa synteettisiä aaltoja muun muassa vaihtamalla osoitebittejä, muuttamalla etumerkkiä ja toistamalla näytteitä. Luku pysyy oman aallon rajoissa.
+
+Kukin kortti sisältää 128 monoaaltoa 22 050 Hz:n taajuudella. Yhdessä aallossa on 400 näytteen aluke ja 2 304 näytteen silmukka. Kaksi 12-bittistä näytettä pakataan kolmeen tavuun. Äänidata vie 519 168 tavua ja loppuosa 524 288 tavun kuvasta täytetään nollilla.

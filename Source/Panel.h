@@ -66,7 +66,7 @@ struct Panel final:AudioProcessorEditor,private Timer {
     for(int i=0;i<4;i++)label(g,"TONE "+String(i+1),52+i*65,159,57,20,ice,14);
     grad(g,{321,20,479,132},0x15161d,0x666a73,9);
     box(g,{324,23,473,126},0x141820,7);
-    label(g,"PROGRAM",330,158,90,20,ice,15);
+    label(g,"ROM SELECT",330,158,90,20,ice,15);
     box(g,{424,168,590,1},0x6a6e78);
     label(g,"BANK SELECT",821,18,195,20,ice,15);
     label(g,"VECTOR CONTROL",1036,19,151,20,teal,15);
@@ -98,7 +98,7 @@ struct Panel final:AudioProcessorEditor,private Timer {
     grad(g,{24,486,144,193},0x31343b,0x15171d);
     label(g,"OUTPUT",34,494,122,22,ice,15);
     label(g,"ATTIC",38,587,116,29,ice,23);label(g,"W O R K S H O P",39,613,114,20,ice,13);
-    label(g,"v0.5.0",33,638,126,22,0xa9aeb6,14,true);
+    label(g,"v0.6.0",33,638,126,22,0xa9aeb6,14,true);
  }
  Panel(Memory& processor):AudioProcessorEditor(processor),p(processor){
     setOpaque(true);base();setResizable(true,true);setResizeLimits(930,510,1860,1020);
@@ -108,10 +108,8 @@ struct Panel final:AudioProcessorEditor,private Timer {
  ~Panel()override{release();}
  int idx(int i)const{return page<5?40*layer+8*page+i:160+8*(page-5)+i;}
  int cartridge()const{return p.selected.load()/64;}
- bool euro()const{return cartridge()==1;}
- bool choir()const{return cartridge()==2;}
- const char* waveName(int i)const{return choir()?pcm::choirNames[i]:euro()?pcm::euroNames[i]:pcm::names[i];}
- bool looped(int i)const{return (choir()?pcm::choirWaves[i]:euro()?pcm::euroWaves[i]:pcm::waves[i]).loop>=0;}
+ const char* waveName(int i)const{return mk::cards[cartridge()].names[i];}
+ bool looped(int i)const{return mk::cards[cartridge()].table[i].loop>=0;}
  String display(int j){
     int v=p.value(j),k=j<160?j%40:j-120;
     if(k==0)return String::fromUTF8(waveName(v));
@@ -128,18 +126,17 @@ struct Panel final:AudioProcessorEditor,private Timer {
  }
  void paint(Graphics& g)override{
     g.addTransform(AffineTransform::scale(zoom));g.drawImageAt(plate,0,0);
-    label(g,choir()?"A":euro()?"PN":"FL",1031,48,27,20);label(g,choir()?"E":euro()?"LD":"VN",1166,48,27,20);
-    label(g,choir()?"O":euro()?"BR":"HN",1031,192,27,20);label(g,choir()?"I":euro()?"AH":"VO",1166,192,27,20);
     int program=p.selected.load(),id=program%64;
-    keycap(g,{431,154,117,25},"ROM 02  FACTORY",program<64,teal,13);
-    keycap(g,{555,154,131,25},"ROM 03  EURODANCE",program>=64&&program<128,pink,13);
-    keycap(g,{693,154,113,25},"ROM 04  KUORO",program>=128,teal,13);
+    const auto& card=mk::cards[program/64];
+    for(int i=0;i<4;i++)label(g,card.tags[i],1031+135*(i%2),48+144*(i/2),27,20);
+    for(int i=0;i<int(std::size(mk::cards));i++)
+        keycap(g,{431.f+97*i,154,91,25},mk::cards[i].label,program/64==i,i%2?pink:teal,13);
     grad(g,{337,34,446,104},0x739c81,0xaacfa3,3);
     for(int y=35;y<138;y+=3){g.setColour(Colours::black.withAlpha(.054f));g.drawHorizontalLine(y,337,783);}
     grad(g,{338,34,444,4},0x405e4e,0x769980);
     String code=String::charToString('A'+id/8)+"0"+String(id%8+1);
     label(g,code+" "+p.getProgramName(program).toUpperCase(),350,41,306,30,ink,25,true,Justification::centredLeft);
-    label(g,String::fromUTF8(program>=128?mk::choirBanks[id/8]:program>=64?mk::euroBanks[id/8]:mk::bankNames[id/8]),647,44,124,23,ink,17,true,Justification::centredRight);
+    label(g,String::fromUTF8(card.groups[id/8]),647,44,124,23,ink,17,true,Justification::centredRight);
     box(g,{350,74,418,1},ink);
     for(int i=0;i<4;i++){
         int j=i*40;float x=350+211*(i%2),y=79+(i/2)*26;
@@ -242,8 +239,9 @@ struct Panel final:AudioProcessorEditor,private Timer {
     release();float x=e.position.x/zoom,y=e.position.y/zoom;
     if(y>=486){if(x<167){if(y>549&&y<583){p.keys.allNotesOff(0);p.panic=true;}}else{drag=-3;play(x,y);}return;}
     if(x>1030&&x<1195&&y>40&&y<218){drag=-2;for(int j:{176,177})p.param[j]->beginChangeGesture();mouseDrag(e);return;}
-    if(y>=152&&y<181&&x>=431&&x<806){
-        int next=x<551?0:x<690?1:2;
+    if(y>=154&&y<179&&x>=431&&x<431+97*int(std::size(mk::cards))){
+        int next=int((x-431)/97);
+        if(x>=431+97*next+91)return;
         if(next!=cartridge())p.setCurrentProgram(next?next*64:48);
         repaint();return;
     }

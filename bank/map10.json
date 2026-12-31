@@ -1,0 +1,1158 @@
+{
+  "rate": 22050,
+  "usedBytes": 519168,
+  "waves": {
+    "Bone String 1": {
+      "offset": 0,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Bone String 2": {
+      "offset": 4056,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Bone String 3": {
+      "offset": 8112,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Bone String 4": {
+      "offset": 12168,
+      "samples": 2704,
+      "root": 61,
+      "tune": -2,
+      "hz": 277.5390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Bone String 5": {
+      "offset": 16224,
+      "samples": 2704,
+      "root": 63,
+      "tune": 27,
+      "hz": 306.25,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Bone String 6": {
+      "offset": 20280,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Bone String 7": {
+      "offset": 24336,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Bone String 8": {
+      "offset": 28392,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 1": {
+      "offset": 32448,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 2": {
+      "offset": 36504,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 3": {
+      "offset": 40560,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 4": {
+      "offset": 44616,
+      "samples": 2704,
+      "root": 64,
+      "tune": 22,
+      "hz": 325.390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 5": {
+      "offset": 48672,
+      "samples": 2704,
+      "root": 56,
+      "tune": -24,
+      "hz": 210.546875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 6": {
+      "offset": 52728,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 7": {
+      "offset": 56784,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Hollow Rib 8": {
+      "offset": 60840,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 1": {
+      "offset": 64896,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 2": {
+      "offset": 68952,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 3": {
+      "offset": 73008,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 4": {
+      "offset": 77064,
+      "samples": 2704,
+      "root": 58,
+      "tune": 25,
+      "hz": 229.6875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 5": {
+      "offset": 81120,
+      "samples": 2704,
+      "root": 60,
+      "tune": 21,
+      "hz": 258.3984375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 6": {
+      "offset": 85176,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 7": {
+      "offset": 89232,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Reed Pipe 8": {
+      "offset": 93288,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 1": {
+      "offset": 97344,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 2": {
+      "offset": 101400,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 3": {
+      "offset": 105456,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 4": {
+      "offset": 109512,
+      "samples": 2704,
+      "root": 61,
+      "tune": -2,
+      "hz": 277.5390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 5": {
+      "offset": 113568,
+      "samples": 2704,
+      "root": 63,
+      "tune": 27,
+      "hz": 306.25,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 6": {
+      "offset": 117624,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 7": {
+      "offset": 121680,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Peat Air 8": {
+      "offset": 125736,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 1": {
+      "offset": 129792,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 2": {
+      "offset": 133848,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 3": {
+      "offset": 137904,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 4": {
+      "offset": 141960,
+      "samples": 2704,
+      "root": 64,
+      "tune": 22,
+      "hz": 325.390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 5": {
+      "offset": 146016,
+      "samples": 2704,
+      "root": 56,
+      "tune": -24,
+      "hz": 210.546875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 6": {
+      "offset": 150072,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 7": {
+      "offset": 154128,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Stone Wire 8": {
+      "offset": 158184,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 1": {
+      "offset": 162240,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 2": {
+      "offset": 166296,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 3": {
+      "offset": 170352,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 4": {
+      "offset": 174408,
+      "samples": 2704,
+      "root": 58,
+      "tune": 25,
+      "hz": 229.6875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 5": {
+      "offset": 178464,
+      "samples": 2704,
+      "root": 60,
+      "tune": 21,
+      "hz": 258.3984375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 6": {
+      "offset": 182520,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 7": {
+      "offset": 186576,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Slate Box 8": {
+      "offset": 190632,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 1": {
+      "offset": 194688,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 2": {
+      "offset": 198744,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 3": {
+      "offset": 202800,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 4": {
+      "offset": 206856,
+      "samples": 2704,
+      "root": 61,
+      "tune": -2,
+      "hz": 277.5390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 5": {
+      "offset": 210912,
+      "samples": 2704,
+      "root": 63,
+      "tune": 27,
+      "hz": 306.25,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 6": {
+      "offset": 214968,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 7": {
+      "offset": 219024,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wind Bow 8": {
+      "offset": 223080,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 1": {
+      "offset": 227136,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 2": {
+      "offset": 231192,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 3": {
+      "offset": 235248,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 4": {
+      "offset": 239304,
+      "samples": 2704,
+      "root": 64,
+      "tune": 22,
+      "hz": 325.390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 5": {
+      "offset": 243360,
+      "samples": 2704,
+      "root": 56,
+      "tune": -24,
+      "hz": 210.546875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 6": {
+      "offset": 247416,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 7": {
+      "offset": 251472,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Gust 8": {
+      "offset": 255528,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 1": {
+      "offset": 259584,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 2": {
+      "offset": 263640,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 3": {
+      "offset": 267696,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 4": {
+      "offset": 271752,
+      "samples": 2704,
+      "root": 58,
+      "tune": 25,
+      "hz": 229.6875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 5": {
+      "offset": 275808,
+      "samples": 2704,
+      "root": 60,
+      "tune": 21,
+      "hz": 258.3984375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 6": {
+      "offset": 279864,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 7": {
+      "offset": 283920,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Dark Pipe 8": {
+      "offset": 287976,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 1": {
+      "offset": 292032,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 2": {
+      "offset": 296088,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 3": {
+      "offset": 300144,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 4": {
+      "offset": 304200,
+      "samples": 2704,
+      "root": 61,
+      "tune": -2,
+      "hz": 277.5390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 5": {
+      "offset": 308256,
+      "samples": 2704,
+      "root": 63,
+      "tune": 27,
+      "hz": 306.25,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 6": {
+      "offset": 312312,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 7": {
+      "offset": 316368,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Shadow Reed 8": {
+      "offset": 320424,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 1": {
+      "offset": 324480,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 2": {
+      "offset": 328536,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 3": {
+      "offset": 332592,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 4": {
+      "offset": 336648,
+      "samples": 2704,
+      "root": 64,
+      "tune": 22,
+      "hz": 325.390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 5": {
+      "offset": 340704,
+      "samples": 2704,
+      "root": 56,
+      "tune": -24,
+      "hz": 210.546875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 6": {
+      "offset": 344760,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 7": {
+      "offset": 348816,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Glass Wire 8": {
+      "offset": 352872,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 1": {
+      "offset": 356928,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 2": {
+      "offset": 360984,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 3": {
+      "offset": 365040,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 4": {
+      "offset": 369096,
+      "samples": 2704,
+      "root": 58,
+      "tune": 25,
+      "hz": 229.6875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 5": {
+      "offset": 373152,
+      "samples": 2704,
+      "root": 60,
+      "tune": 21,
+      "hz": 258.3984375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 6": {
+      "offset": 377208,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 7": {
+      "offset": 381264,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crystal Box 8": {
+      "offset": 385320,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 1": {
+      "offset": 389376,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 2": {
+      "offset": 393432,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 3": {
+      "offset": 397488,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 4": {
+      "offset": 401544,
+      "samples": 2704,
+      "root": 61,
+      "tune": -2,
+      "hz": 277.5390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 5": {
+      "offset": 405600,
+      "samples": 2704,
+      "root": 63,
+      "tune": 27,
+      "hz": 306.25,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 6": {
+      "offset": 409656,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 7": {
+      "offset": 413712,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Copper Beak 8": {
+      "offset": 417768,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 1": {
+      "offset": 421824,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 2": {
+      "offset": 425880,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 3": {
+      "offset": 429936,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 4": {
+      "offset": 433992,
+      "samples": 2704,
+      "root": 64,
+      "tune": 22,
+      "hz": 325.390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 5": {
+      "offset": 438048,
+      "samples": 2704,
+      "root": 56,
+      "tune": -24,
+      "hz": 210.546875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 6": {
+      "offset": 442104,
+      "samples": 2704,
+      "root": 58,
+      "tune": -45,
+      "hz": 239.2578125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 7": {
+      "offset": 446160,
+      "samples": 2704,
+      "root": 60,
+      "tune": -41,
+      "hz": 267.96875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Crane Throat 8": {
+      "offset": 450216,
+      "samples": 2704,
+      "root": 62,
+      "tune": -18,
+      "hz": 296.6796875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 1": {
+      "offset": 454272,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 2": {
+      "offset": 458328,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 3": {
+      "offset": 462384,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 4": {
+      "offset": 466440,
+      "samples": 2704,
+      "root": 58,
+      "tune": 25,
+      "hz": 229.6875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 5": {
+      "offset": 470496,
+      "samples": 2704,
+      "root": 60,
+      "tune": 21,
+      "hz": 258.3984375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 6": {
+      "offset": 474552,
+      "samples": 2704,
+      "root": 62,
+      "tune": 39,
+      "hz": 287.109375,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 7": {
+      "offset": 478608,
+      "samples": 2704,
+      "root": 63,
+      "tune": -26,
+      "hz": 315.8203125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Wing String 8": {
+      "offset": 482664,
+      "samples": 2704,
+      "root": 55,
+      "tune": -43,
+      "hz": 200.9765625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 1": {
+      "offset": 486720,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 2": {
+      "offset": 490776,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 3": {
+      "offset": 494832,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 4": {
+      "offset": 498888,
+      "samples": 2704,
+      "root": 61,
+      "tune": -2,
+      "hz": 277.5390625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 5": {
+      "offset": 502944,
+      "samples": 2704,
+      "root": 63,
+      "tune": 27,
+      "hz": 306.25,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 6": {
+      "offset": 507000,
+      "samples": 2704,
+      "root": 55,
+      "tune": 41,
+      "hz": 191.40625,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 7": {
+      "offset": 511056,
+      "samples": 2704,
+      "root": 57,
+      "tune": -1,
+      "hz": 220.1171875,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    },
+    "Chitin 8": {
+      "offset": 515112,
+      "samples": 2704,
+      "root": 59,
+      "tune": -13,
+      "hz": 248.828125,
+      "loopStart": 400,
+      "loopEndExclusive": 2704
+    }
+  }
+}

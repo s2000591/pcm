@@ -12,6 +12,9 @@ struct Wave { int offset,n,loop; double hz; };
 #include "Waves.inc"
 #include "EuroWaves.inc"
 #include "ChoirWaves.inc"
+#include "DreamWaves.inc"
+#include "WorldWaves.inc"
+#include "BrokenWaves.inc"
 struct Rom {
     std::array<unsigned char,524288> data{};
     const Wave* const table;
