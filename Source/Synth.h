@@ -63,6 +63,7 @@ struct Synth {
  VectorBank vectors;
  State p=program(48);
  Note notes[32]{};
+ unsigned audible=15;
  FX fx;
  double sr=48000,bend[16]{},wheel[16]{};
  bool pedal[16]{};
@@ -175,6 +176,7 @@ struct Synth {
                 for(int j=0;j<4;j++)sum+=(n.mem[j]+=std::abs(bands[j]));
                 for(int j=0;j<4;j++)n.colour[j]=.12+std::min(2.9,4*n.mem[j]/sum);
             }
+            if(!(audible & (1u<<i)))continue;
             auto& bus=i?body:attack;
             bus[0]+=x*(1-v.pan);bus[1]+=x*(1+v.pan);
         }

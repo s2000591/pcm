@@ -35,8 +35,33 @@ int probe(){
  }
  proc->setCurrentProgram(192);proc->keys.reset();proc->level=0;
  std::unique_ptr<AudioProcessorEditor> ui(proc->createEditor());
- auto img=ui->createComponentSnapshot(ui->getLocalBounds(),true,1.25f);
- File file=File::getCurrentWorkingDirectory().getChildFile("Muistikuva.png");
- file.deleteFile();FileOutputStream stream(file);
- return PNGImageFormat().writeImageToStream(img,stream)?0:5;
+ auto& panel=static_cast<Panel&>(*ui);
+ auto capture=[&](String name){
+    auto img=ui->createComponentSnapshot(ui->getLocalBounds(),true,1.25f);
+    File file=File::getCurrentWorkingDirectory().getChildFile(name+".png");
+    file.deleteFile();FileOutputStream stream(file);
+    return PNGImageFormat().writeImageToStream(img,stream);
+ };
+ if(!capture("Muistikuva"))return 5;
+ if(panel.browser.resultCount()!=384)return 10;
+ panel.browser.step(-1);
+ if(proc->getCurrentProgram()!=191)return 11;
+ panel.browser.step(1);
+ if(proc->getCurrentProgram()!=192)return 12;
+ proc->put(1,11);panel.compare();panel.compare();
+ if(proc->value(1)!=11)return 13;
+ panel.solos=2;panel.monitor();if(proc->audible!=2)return 14;
+ panel.mutes=2;panel.monitor();if(proc->audible!=0)return 15;
+ proc->setCurrentProgram(48);panel.syncProgram();
+ if(proc->audible!=15)return 16;
+ panel.browse(false);
+ if(!capture("Muistikuva-Browser"))return 17;
+ panel.browser.setVisible(false);
+ panel.keysVisible=false;panel.page=1;panel.layer=1;
+ if(!capture("Muistikuva-Graphs"))return 18;
+ for(int page=0;page<8;page++)for(int layer=0;layer<4;layer++){
+    panel.page=page;panel.layer=layer;
+    for(int i=0;i<8;i++)if(panel.idx(i)!=(page<5?layer*40+page*8+i:160+(page-5)*8+i))return 19;
+ }
+ return 0;
 }

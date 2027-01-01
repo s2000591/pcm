@@ -15,6 +15,8 @@ public:
  mk::Synth* active=nullptr;
  MidiKeyboardState keys;
  std::atomic<bool> panic{false};
+ std::atomic<unsigned> audible{15};
+ std::atomic<int> watch{-1},cursor{-1};
  std::atomic<int> selected{48};
  std::atomic<float> level{0};
  std::array<AudioParameterInt*,mk::count> param{};
@@ -68,6 +70,7 @@ public:
     }
     if(panic.exchange(false))synth.reset();
     for(int i=0;i<mk::count;i++)synth.p[i]=float(value(i));
+    synth.audible=audible.load();
     int len=b.getNumSamples();keys.processNextMidiBuffer(midi,0,len,true);
     int pos=0;float peak=0;
     auto run=[&](int end){while(pos<end){

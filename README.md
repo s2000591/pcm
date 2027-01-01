@@ -1,8 +1,14 @@
-# Muistikuva 0.6.0 · MK-128
+# Muistikuva 0.7.0 · MK-128
 
 Nelikerroksinen PCM-vektorisyntetisaattori. Standalone ja VST3 sisältävät kuusi 512 KiB:n ROM-korttia, 768 aaltoa ja 384 ohjelmaa. [Äänilähteet](SOURCES.md) · [Kymmenen seuraavaa ROM-ideaa](docs/ROM-ideat.md)
 
-Valitse näytön alta **ROM SELECT**, sitten **BANK SELECT** A–H ja ohjelma 01–08. Kortin vaihto katkaisee soivat nuotit ja kaiut. Tallenna muokkaukset DAW-projektiin ennen vaihtoa. Kortin numero on pysyvä tunniste. Ohjelmat ovat peräkkäin alla olevassa järjestyksessä.
+Avaa **BROWSE** tai paina ohjelman nimeä. Valitse esimerkiksi **All banks** ja **Pad**. Haku kattaa nimen, koodin, kortin, ryhmän ja äänityypit. Tyypit on määritetty ryhmittäin. Klikkaa riviä tai liiku ylös ja alas. Enter tai kaksoisnapsautus sulkee selaimen. Esc sulkee sen säilyttäen valinnan. Soita MIDI:llä tai alareunan koskettimilla.
+
+Tähti tallentaa suosikin käyttäjäkohtaisesti. FAVOURITES näyttää kaikki suosikit. Reset poistaa rajaukset. Näytön nuolet, rulla ja RANDOM käyttävät nykyisiä hakutuloksia myös selaimen sulkemisen jälkeen. Jos lista on tyhjä, avaa BROWSE ja valitse Reset. COMPARE vaihtaa tehdassoundiin, RESTORE palauttaa säädöt. Palauta ne ennen ohjelman vaihtamista tai editorin sulkemista.
+
+Vedä kerroksen LEVEL-palkkia. MUTE ja SOLO ovat tilapäisiä ja nollautuvat ohjelman vaihtuessa tai editorin sulkeutuessa. GRAPHS vaihtaa koskettimet graafeihin. Vedä A-, D- ja R-pisteitä vaakasuunnassa sekä S-pistettä pystysuunnassa. Aikavälit on skaalattu erikseen. Alipäästökäyrä näyttää suotimen perusvasteen ilman modulaatiota. Vektoriohjaimen pinkki piste seuraa valitun kerroksen uusinta soivaa vektoriääntä.
+
+ Kortin vaihto katkaisee soivat nuotit ja kaiut. Tallenna muokkaukset DAW-projektiin ennen vaihtoa. Kortin numero on pysyvä tunniste. Ohjelmat ovat peräkkäin alla olevassa järjestyksessä.
 
 | Painike | Kortti | Ohjelmaindeksit | Aloita tästä |
 |---|---|---|---|
@@ -50,7 +56,7 @@ Testi käy läpi 384 aallon rajat, virityksen ja silmukkasaumat sekä 192 ohjelm
 
 ## ROM 04 · Kuoro
 
-Käynnistä Muistikuva 0.6.0 ja paina näytön alta **04 KUORO**. Valitse BANK SELECT A–H ja PROGRAM 01–08. Vapauta soivat nuotit ja tallenna omat säädöt ennen pankin vaihtoa. Kokeile aluksi MIDI-nuotteja 45, 52, 60 ja 67 yhtä aikaa ja pidä niitä vähintään 12 sekuntia. Modulaatiopyörä avaa suodinta.
+Valitse selaimesta **04 KUORO** ja haluamasi ohjelma. Vapauta soivat nuotit ja tallenna omat säädöt ennen pankin vaihtoa. Kokeile aluksi MIDI-nuotteja 45, 52, 60 ja 67 yhtä aikaa ja pidä niitä vähintään 12 sekuntia. Modulaatiopyörä avaa suodinta.
 
 | Ryhmä | Kokeile | Mitä kuuluu |
 |---|---|---|
@@ -83,7 +89,7 @@ Testi tarkistaa silmukoiden rajat ja virityksen sekä kaikki ohjelmat kolmella n
 
 ## ROM 03 · Eurodance
 
-Avaa Muistikuva 0.4.0 tai uudempi ja paina näytön alta **03 EURO**. Ensimmäinen ohjelma on A01 Yövuoro 94. Valitse sitten BANK SELECT A–H ja PROGRAM 01–08. **ROM 02 FACTORY** palauttaa vanhan G01 Iltavuoron. Pankkia vaihtaessasi vapauta koskettimet ensin. Vaihto katkaisee soivat nuotit ja kaiun sekä lataa uuden ohjelman säädöt. Tallenna omat säädöt ennen vaihtoa.
+Valitse selaimesta **03 EURO**. Ensimmäinen ohjelma on A01 Yövuoro 94. G01 Iltavuoro löytyy kortilta **02 FACTORY**. Pankkia vaihtaessasi vapauta koskettimet ensin. Vaihto katkaisee soivat nuotit ja kaiun sekä lataa uuden ohjelman säädöt. Tallenna omat säädöt ennen vaihtoa.
 
 | Pankki | Soundit | Kokeile |
 |---|---|---|
@@ -113,12 +119,12 @@ Pankin lähteet ovat [ROM03.bin](bank/ROM03.bin), [kartta](bank/map03.json), [oh
 
 ## Windows x64
 
-Pura Actions-paketti. Avaa Muistikuva.exe ja valitse Options-valikosta äänilaite sekä MIDI-tulo. Voit myös soittaa hiirellä. Kopioi koko Muistikuva.vst3-kansio VST3-hakemistoon ja skannaa pluginit uudelleen. Paikallinen käännös onnistuu build.bat-tiedostolla. Tarvitset Gitin, CMake 3.22+ ja Visual Studion C++-työkalut. Ensimmäinen käännös lataa JUCE-riippuvuuden.
+Pura Actions-paketti. Avaa Muistikuva.exe ja valitse Options-valikosta äänilaite sekä MIDI-tulo. Voit myös soittaa hiirellä. Kopioi koko Muistikuva.vst3-kansio VST3-hakemistoon ja skannaa pluginit uudelleen. Paikallinen käännös onnistuu build.bat-tiedostolla. Tarvitset Gitin, CMake 3.22+ ja Visual Studion C++-työkalut. Ensimmäinen käännös lataa JUCE:n ja kirjaston lukitun version.
 
 ## Soittaminen
 
-* BANK SELECT valitsee pankin A–H, PROGRAM paikan 01–08. Valinta lataa tehdasasetukset heti. Tallenna omat säädöt DAW-projektiin ennen vaihtoa.
-* TONE tai LCD:n rivi valitsee kerroksen. WAVE, ENV, FILTER, MOD ja MOTION ovat kerroskohtaisia. MASTER, EFFECTS ja SYSTEM ovat yhteisiä. Vedä nuppia ylös tai alas, käytä rullaa tai pidä Shift pohjassa hienosäätöön. Oikea painike palauttaa tavallisen nupin tehdasarvoon. Wave- ja Cross-valinnat avautuvat valikkona.
+* BROWSE näyttää kaikki ohjelmat. Valinta lataa tehdasasetukset heti. Tallenna omat säädöt DAW-projektiin ennen vaihtoa.
+* Kerroksen nimipainike valitsee kerroksen. WAVE, ENV, FILTER, MOD ja MOTION ovat kerroskohtaisia. MASTER, EFFECTS ja SYSTEM ovat yhteisiä. Vedä nuppia ylös tai alas, käytä rullaa tai pidä Shift pohjassa hienosäätöön. Oikea painike palauttaa tavallisen nupin tehdasarvoon. Wave- ja Cross-valinnat avautuvat valikkona.
 * WAVE asettaa näytteen, äänenvoimakkuuden, transponoinnin, hienovireen sentteinä, panoroinnin, aloitusviiveen ja nuottialueen. ENV sisältää vahvistimen ADSR:n, vireverhon ja voimakkuusalueen. Ajat ovat millisekunteja. FILTER on resonoiva alipäästö omalla verhokäyrällä.
 * MOD sisältää kaksi LFO:ta sekä kerroksen modulaatioreitin. MASTER lisää toisen reitin kaikkiin kerroksiin. Lähteitä ovat LFO:t, modulaatiopyörä, kosketusvoima, sävelkorkeus ja suodinverho. Kohteita ovat vire, suodin, taso, panorointi ja vektorin X.
 * MOD-sivun Vector vaihtaa aallon nelikulmaiseen vektoritaulukkoon. Kahva liikuttaa kaikkia vektorikerroksia. MOTION-sivun XY time 0 antaa käsiohjauksen. Muut arvot kiertävät kahvan ympärillä. ROM 02:n kulmissa ovat huilu, viulu, torvi ja kuoro. ROM 03 käyttää pianoa, leadia, vaskisointia ja synteettistä A-vokaalia. ROM 04:n kulmissa ovat ylhäällä A ja E sekä alhaalla O ja I. Kahvan reittiä ei vielä voi nauhoittaa.
