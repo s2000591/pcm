@@ -89,7 +89,27 @@ public:
         else if(m.isControllerOfType(64))synth.sustain(m.getControllerValue()>=64,c);
         else if(m.isAllNotesOff()||m.isAllSoundOff())synth.reset();
     }
-    run(len);midi.clear();level.store(std::max(peak,.94f*level.load()));
+    run(len);midi.clear();
+    // Publish one coherent XY pair for the newest playing vector voice.
+    int layer=watch.load();
+    if(isPositiveAndBelow(layer,4)){
+        int xy=-1;
+        int64_t newest=-1;
+        for(auto& n:synth.notes){
+            auto& tone=n.tone[layer];
+            if(n.key<0||n.stamp<=newest||tone.w<0||!tone.m.bank||n.frame<=tone.start)continue;
+            newest=n.stamp;
+            auto& m=tone.m;
+            double pos=(n.frame-tone.start)*4./(synth.sr*std::max(.01,m.seconds));
+            int k=int(std::fmod(pos,4.));
+            double f=tone.r.smooth(pos-std::floor(pos));
+            auto a=m.path[k],b=m.path[(k+1)%4];
+            auto axis=[](double v){return roundToInt(100*jlimit(0.,1.,v));};
+            xy=axis(a.x+(b.x-a.x)*f)+128*axis(a.y+(b.y-a.y)*f);
+        }
+        cursor=xy;
+    }
+    level.store(std::max(peak,.94f*level.load()));
  }
  bool hasEditor()const override{return true;}
  AudioProcessorEditor* createEditor()override;

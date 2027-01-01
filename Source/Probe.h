@@ -63,5 +63,11 @@ int probe(){
     panel.page=page;panel.layer=layer;
     for(int i=0;i<8;i++)if(panel.idx(i)!=(page<5?layer*40+page*8+i:160+(page-5)*8+i))return 19;
  }
+ proc->watch=1;
+ b.clear();b.addEvent(MidiMessage::noteOn(1,60,0.8f),0);
+ for(int i=0;i<60;i++)proc->processBlock(data,b);
+ int first=proc->cursor.load();
+ for(int i=0;i<35;i++)proc->processBlock(data,b);
+ if(first<0||proc->cursor<0||proc->cursor==first)return 20;
  return 0;
 }
